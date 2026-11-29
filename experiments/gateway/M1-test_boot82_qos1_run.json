@@ -1,0 +1,21 @@
+{
+  "config": {
+    "run": "M1-test",
+    "dev": "esp32-1",
+    "boot": 82,
+    "qos": 1,
+    "keepalive": 30,
+    "retransmit_ms": 1000,
+    "queue_len": 100,
+    "clean_session": 0,
+    "broker": "mqtt://192.168.100.2:1883"
+  },
+  "counters": {
+    "generated": 50,
+    "enqueued": 50,
+    "dropped_src": 0,
+    "send_ok": 50,
+    "send_fail": 0,
+    "queue_max": 1
+  }
+}

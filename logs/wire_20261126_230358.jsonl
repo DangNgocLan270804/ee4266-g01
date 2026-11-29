@@ -1,0 +1,8 @@
+{"t_ms":1795709038339.275,"dup":0,"qos":1,"retain":0,"mid":8,"topic":"ee4266/g01/pc-test/sensor/temp","len":82}
+{"t_ms":1795709038339.629,"dup":0,"qos":1,"retain":0,"mid":9,"topic":"ee4266/g01/pc-test/status","len":6}
+{"t_ms":1795709038339.839,"dup":0,"qos":1,"retain":0,"mid":10,"topic":"ee4266/g01/pc-test/sensor/temp","len":83}
+{"t_ms":1795709038340.135,"dup":0,"qos":1,"retain":0,"mid":11,"topic":"ee4266/g01/pc-test/sensor/temp","len":83}
+{"t_ms":1795709038340.318,"dup":0,"qos":1,"retain":0,"mid":12,"topic":"ee4266/g01/pc-test/sensor/temp","len":83}
+{"t_ms":1795709038340.482,"dup":0,"qos":1,"retain":0,"mid":13,"topic":"ee4266/g01/pc-test/sensor/temp","len":83}
+{"t_ms":1795709038340.719,"dup":0,"qos":1,"retain":0,"mid":14,"topic":"ee4266/g01/pc-test/status","len":7}
+{"t_ms":1795709038340.992,"dup":0,"qos":1,"retain":1,"mid":15,"topic":"ee4266/g01/pc-test/status","len":7}

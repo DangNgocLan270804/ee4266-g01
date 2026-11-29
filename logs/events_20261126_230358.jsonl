@@ -1,0 +1,3 @@
+{"t_ms":1795709038335.277,"event":"start","topic":"ee4266/g01/#","client_id":"ee4266-g01-logger","out_dir":"C:\\ee4266\\logs","paho":"2.2.0","python":"3.13.17"}
+{"t_ms":1795709038339.063,"event":"connect","reason":"Success","session_present":true,"client_id":"ee4266-g01-logger","clean_session":0,"keepalive":60,"host":"127.0.0.1","port":1883}
+{"t_ms":1795709038340.881,"event":"suback","topic":"ee4266/g01/#","requested_qos":2,"granted_qos":[2],"ok":true}

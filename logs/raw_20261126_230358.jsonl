@@ -1,0 +1,8 @@
+{"t_recv_ms":1795709038339.375,"t_cb_ms":1795709038339.388,"topic":"ee4266/g01/pc-test/sensor/temp","qos":1,"dup":0,"retain":0,"mid":8,"len":82,"payload":"{\"run\":\"TEST-230249\",\"dev\":\"pc-test\",\"boot\":0,\"seq\":1,\"ts\":1795708969448,\"v\":25.3}"}
+{"t_recv_ms":1795709038339.674,"t_cb_ms":1795709038339.682,"topic":"ee4266/g01/pc-test/status","qos":1,"dup":0,"retain":0,"mid":9,"len":6,"payload":"online"}
+{"t_recv_ms":1795709038339.886,"t_cb_ms":1795709038339.892,"topic":"ee4266/g01/pc-test/sensor/temp","qos":1,"dup":0,"retain":0,"mid":10,"len":83,"payload":"{\"run\":\"TEST-230249\",\"dev\":\"pc-test\",\"boot\":0,\"seq\":2,\"ts\":1795708970449,\"v\":24.98}"}
+{"t_recv_ms":1795709038340.166,"t_cb_ms":1795709038340.171,"topic":"ee4266/g01/pc-test/sensor/temp","qos":1,"dup":0,"retain":0,"mid":11,"len":83,"payload":"{\"run\":\"TEST-230249\",\"dev\":\"pc-test\",\"boot\":0,\"seq\":3,\"ts\":1795708971449,\"v\":24.67}"}
+{"t_recv_ms":1795709038340.362,"t_cb_ms":1795709038340.368,"topic":"ee4266/g01/pc-test/sensor/temp","qos":1,"dup":0,"retain":0,"mid":12,"len":83,"payload":"{\"run\":\"TEST-230249\",\"dev\":\"pc-test\",\"boot\":0,\"seq\":4,\"ts\":1795708972449,\"v\":24.88}"}
+{"t_recv_ms":1795709038340.591,"t_cb_ms":1795709038340.597,"topic":"ee4266/g01/pc-test/sensor/temp","qos":1,"dup":0,"retain":0,"mid":13,"len":83,"payload":"{\"run\":\"TEST-230249\",\"dev\":\"pc-test\",\"boot\":0,\"seq\":5,\"ts\":1795708973448,\"v\":24.52}"}
+{"t_recv_ms":1795709038340.739,"t_cb_ms":1795709038340.743,"topic":"ee4266/g01/pc-test/status","qos":1,"dup":0,"retain":0,"mid":14,"len":7,"payload":"offline"}
+{"t_recv_ms":1795709038341.01,"t_cb_ms":1795709038341.016,"topic":"ee4266/g01/pc-test/status","qos":1,"dup":0,"retain":1,"mid":15,"len":7,"payload":"offline"}
