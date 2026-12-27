@@ -1,0 +1,59 @@
+{"type": "connect", "t_ms": 1797048640960.2507, "rc": "Success", "session_present": true}
+{"type": "ack", "t_recv_ms": 1797048640965.3142, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000001\",\"ver\":1,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589151}"}
+{"type": "ack", "t_recv_ms": 1797048640965.3142, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000002\",\"ver\":2,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589153}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000003\",\"ver\":3,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589204}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000004\",\"ver\":4,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589206}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000004\",\"ver\":4,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589207}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000005\",\"ver\":5,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589208}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000004-s\",\"ver\":4,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589210}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000006\",\"ver\":6,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589211}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000007\",\"ver\":7,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589213}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000008\",\"ver\":8,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589214}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000008\",\"ver\":8,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589215}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000009\",\"ver\":9,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589217}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000010\",\"ver\":10,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589218}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000009-s\",\"ver\":9,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589219}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000011\",\"ver\":11,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589220}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000012\",\"ver\":12,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589221}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000013\",\"ver\":13,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589222}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000014\",\"ver\":14,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589223}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000014\",\"ver\":14,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589224}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000015\",\"ver\":15,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589225}"}
+{"type": "suback", "t_ms": 1797048640988.28, "granted_qos": [1]}
+{"type": "start", "t_ms": 1797048640988.28, "run": "CMD-M2", "group": "g01", "dev": "esp32-1", "count": 10, "period_s": 2.0, "ttl_ms": 10000, "dup_every": 4, "stale_every": 5, "client_id": "ee4266-g01-cmd", "first_ver": 21}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000014-s\",\"ver\":14,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589226}"}
+{"type": "send", "t_send_ms": 1797048640988.28, "mid": 2, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000021", "ver": 21, "ts": 1797048640988, "ttl_ms": 10000, "led": 1}}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000016\",\"ver\":16,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589227}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000017\",\"ver\":17,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589228}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000018\",\"ver\":18,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589229}"}
+{"type": "ack", "t_recv_ms": 1797048640981.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000018\",\"ver\":18,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589230}"}
+{"type": "ack", "t_recv_ms": 1797048640996.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000019\",\"ver\":19,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589231}"}
+{"type": "ack", "t_recv_ms": 1797048640996.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000020\",\"ver\":20,\"led\":0,\"status\":\"expired\",\"t_applied\":1797048589232}"}
+{"type": "ack", "t_recv_ms": 1797048640996.314, "topic": "ee4266/g01/esp32-1/cmd/led/ack", "qos": 1, "dup": 0, "retain": 0, "payload": "{\"cmd_id\":\"g01-000019-s\",\"ver\":19,\"led\":1,\"status\":\"expired\",\"t_applied\":1797048589233}"}
+{"type": "puback", "t_ms": 1797048640990.198, "mid": 2, "cmd_id": "g01-000021"}
+{"type": "send", "t_send_ms": 1797048642989.1646, "mid": 3, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000022", "ver": 22, "ts": 1797048642989, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048642991.7014, "mid": 3, "cmd_id": "g01-000022"}
+{"type": "send", "t_send_ms": 1797048644990.4517, "mid": 4, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000023", "ver": 23, "ts": 1797048644990, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048644992.8665, "mid": 4, "cmd_id": "g01-000023"}
+{"type": "send", "t_send_ms": 1797048646977.2583, "mid": 5, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000024", "ver": 24, "ts": 1797048646977, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048646977.2583, "mid": 5, "cmd_id": "g01-000024"}
+{"type": "send", "t_send_ms": 1797048647279.346, "mid": 6, "kind": "dup", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000024", "ver": 24, "ts": 1797048647279, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048647279.346, "mid": 6, "cmd_id": "g01-000024"}
+{"type": "send", "t_send_ms": 1797048648983.7942, "mid": 7, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000025", "ver": 25, "ts": 1797048648983, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048648985.8083, "mid": 7, "cmd_id": "g01-000025"}
+{"type": "send", "t_send_ms": 1797048649285.1375, "mid": 8, "kind": "stale", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000024-s", "ver": 24, "ts": 1797048649285, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048649286.6885, "mid": 8, "cmd_id": "g01-000024-s"}
+{"type": "send", "t_send_ms": 1797048650991.0134, "mid": 9, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000026", "ver": 26, "ts": 1797048650991, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048650991.519, "mid": 9, "cmd_id": "g01-000026"}
+{"type": "send", "t_send_ms": 1797048652977.4224, "mid": 10, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000027", "ver": 27, "ts": 1797048652977, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048652977.4224, "mid": 10, "cmd_id": "g01-000027"}
+{"type": "send", "t_send_ms": 1797048654978.5442, "mid": 11, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000028", "ver": 28, "ts": 1797048654978, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048654980.9998, "mid": 11, "cmd_id": "g01-000028"}
+{"type": "send", "t_send_ms": 1797048655279.753, "mid": 12, "kind": "dup", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000028", "ver": 28, "ts": 1797048655279, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048655282.2126, "mid": 12, "cmd_id": "g01-000028"}
+{"type": "send", "t_send_ms": 1797048656984.3098, "mid": 13, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000029", "ver": 29, "ts": 1797048656984, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048656984.3098, "mid": 13, "cmd_id": "g01-000029"}
+{"type": "send", "t_send_ms": 1797048658986.6313, "mid": 14, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000030", "ver": 30, "ts": 1797048658986, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048658987.6404, "mid": 14, "cmd_id": "g01-000030"}
+{"type": "send", "t_send_ms": 1797048659287.678, "mid": 15, "kind": "stale", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000029-s", "ver": 29, "ts": 1797048659287, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048659288.8018, "mid": 15, "cmd_id": "g01-000029-s"}

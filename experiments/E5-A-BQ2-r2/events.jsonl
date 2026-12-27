@@ -1,0 +1,6 @@
+{"t_ms":1798278004053.729,"event":"run_start","run":"E5-A-BQ2-r2","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E5-A-BQ2-r2"}
+{"t_ms":1798278025188.988,"event":"ctl_ack","run":"E5-A-BQ2-r2","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.657,"offset_ms":0.908,"err_bound_ms":1.237,"limit_ms":15.0}}
+{"t_ms":1798278065130.847,"event":"warning","msg":"start E5-A-BQ2-r2 khi lượt E5-A-BQ2-r2 chưa stop – đóng lượt cũ, KHÔNG đo đồng hồ sau"}
+{"t_ms":1798278065130.847,"event":"run_start","run":"E5-A-BQ2-r2","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E5-A-BQ2-r2"}
+{"t_ms":1798278083273.4,"event":"ctl_ack","run":"E5-A-BQ2-r2","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.904,"offset_ms":1.195,"err_bound_ms":1.647,"limit_ms":15.0}}
+{"t_ms":1798278534633.706,"event":"run_stop","run":"E5-A-BQ2-r2"}

@@ -1,0 +1,96 @@
+# netem={'wifi_out': '', 'wifi_in': '', 'up_out': '', 'up_in': ''} e5={'mode': 'down', 'cut_at': 60, 'duration': 60}
+# qdisc noqueue 0: dev lo root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev enp2s0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 169534 bytes 1651 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 74 drop_overlimit 0 new_flow_count 1 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc noqueue 0: dev wlo1 root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev ifb0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc fq_codel 0: dev ifb1 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 210 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+1798107981366	gỡ netem wlo1, ifb0
+1798107981393	gỡ netem enp2s0, ifb1
+# qdisc noqueue 0: dev lo root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev enp2s0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 171683 bytes 1678 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 74 drop_overlimit 0 new_flow_count 1 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc noqueue 0: dev wlo1 root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev ifb0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc fq_codel 0: dev ifb1 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 210 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+1798108113110	ip link set enp2s0 down
+1798108173269	ip link set enp2s0 up
+1798108173282	ip addr replace 192.168.100.1/24 dev enp2s0
+# qdisc noqueue 0: dev lo root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev enp2s0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 226257 bytes 2080 pkt (dropped 0, overlimits 0 requeues 2) 
+#  backlog 0b 0p requeues 2
+#   maxpacket 74 drop_overlimit 0 new_flow_count 2 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc noqueue 0: dev wlo1 root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev ifb0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc fq_codel 0: dev ifb1 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 210 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+1798108253092	gỡ netem wlo1, ifb0
+1798108253119	gỡ netem enp2s0, ifb1
+# qdisc noqueue 0: dev lo root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev enp2s0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 226565 bytes 2085 pkt (dropped 0, overlimits 0 requeues 2) 
+#  backlog 0b 0p requeues 2
+#   maxpacket 74 drop_overlimit 0 new_flow_count 2 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc noqueue 0: dev wlo1 root refcnt 2 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+# qdisc fq_codel 0: dev ifb0 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+# qdisc fq_codel 0: dev ifb1 root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+#  Sent 210 bytes 3 pkt (dropped 0, overlimits 0 requeues 0) 
+#  backlog 0b 0p requeues 0
+#   maxpacket 0 drop_overlimit 0 new_flow_count 0 ecn_mark 0
+#   new_flows_len 0 old_flows_len 0
+1798108288055	gỡ netem wlo1, ifb0
+1798108288080	gỡ netem enp2s0, ifb1
+1798108288088	ip link set enp2s0 up
+1798108288097	ip addr replace 192.168.100.1/24 dev enp2s0

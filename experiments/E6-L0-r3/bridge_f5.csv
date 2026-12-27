@@ -1,0 +1,111 @@
+event,ts_event_ms,run,dev,boot,seq,ts_src_ms,coap_mtype,coap_mid,t_accept,t_pub_submit,t_puback,gw_dwell_ms,attempts,queue_len,note
+published,1798280222375,E6-L0-r3-warmup,esp32-1,298,1,1798280222348,CON,43142,1798280222373,1798280222373,1798280222375,2,1,0,puback_ok
+published,1798280223370,E6-L0-r3-warmup,esp32-1,298,2,1798280223348,CON,43143,1798280223367,1798280223368,1798280223370,3,1,0,puback_ok
+published,1798280224375,E6-L0-r3-warmup,esp32-1,298,3,1798280224348,CON,43144,1798280224372,1798280224373,1798280224375,3,1,0,puback_ok
+published,1798280225375,E6-L0-r3-warmup,esp32-1,298,4,1798280225348,CON,43145,1798280225372,1798280225372,1798280225375,3,1,0,puback_ok
+published,1798280226373,E6-L0-r3-warmup,esp32-1,298,5,1798280226348,CON,43146,1798280226371,1798280226371,1798280226373,2,1,0,puback_ok
+published,1798280227377,E6-L0-r3-warmup,esp32-1,298,6,1798280227348,CON,43147,1798280227375,1798280227375,1798280227377,2,1,0,puback_ok
+published,1798280228373,E6-L0-r3-warmup,esp32-1,298,7,1798280228348,CON,43148,1798280228370,1798280228371,1798280228373,3,1,0,puback_ok
+published,1798280229376,E6-L0-r3-warmup,esp32-1,298,8,1798280229348,CON,43149,1798280229373,1798280229373,1798280229376,3,1,0,puback_ok
+published,1798280230374,E6-L0-r3-warmup,esp32-1,298,9,1798280230348,CON,43150,1798280230371,1798280230371,1798280230373,2,1,0,puback_ok
+published,1798280231380,E6-L0-r3-warmup,esp32-1,298,10,1798280231348,CON,43151,1798280231378,1798280231378,1798280231380,2,1,0,puback_ok
+cmd_ack_ok,1798280235160,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280237163,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280239176,,esp32-1,,,,,,,,,,,0,rtt=19ms code=2.04 Changed
+cmd_ack_ok,1798280241167,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280243169,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280245166,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280247170,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280249167,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280251168,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280253167,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280255177,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280257169,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280259174,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280261172,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280263169,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280265170,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280267184,,esp32-1,,,,,,,,,,,0,rtt=22ms code=2.04 Changed
+cmd_ack_ok,1798280269170,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280271167,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280273168,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280275175,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280277184,,esp32-1,,,,,,,,,,,0,rtt=19ms code=2.04 Changed
+cmd_ack_ok,1798280279173,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280281185,,esp32-1,,,,,,,,,,,0,rtt=22ms code=2.04 Changed
+cmd_ack_ok,1798280283178,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280285178,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280287176,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280289169,,esp32-1,,,,,,,,,,,0,rtt=14ms code=2.04 Changed
+cmd_ack_ok,1798280291171,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280293172,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280295176,,esp32-1,,,,,,,,,,,0,rtt=21ms code=2.04 Changed
+cmd_ack_ok,1798280297173,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280299171,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280301176,,esp32-1,,,,,,,,,,,0,rtt=16ms code=2.04 Changed
+cmd_ack_ok,1798280303179,,esp32-1,,,,,,,,,,,0,rtt=18ms code=2.04 Changed
+cmd_ack_ok,1798280305169,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280307176,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280309168,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280311169,,esp32-1,,,,,,,,,,,0,rtt=15ms code=2.04 Changed
+cmd_ack_ok,1798280313167,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280315170,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280317167,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280319176,,esp32-1,,,,,,,,,,,0,rtt=15ms code=2.04 Changed
+cmd_ack_ok,1798280321174,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280323180,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280325167,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280327168,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280329169,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280331177,,esp32-1,,,,,,,,,,,0,rtt=15ms code=2.04 Changed
+cmd_ack_ok,1798280333179,,esp32-1,,,,,,,,,,,0,rtt=14ms code=2.04 Changed
+cmd_ack_ok,1798280335176,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280337178,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280339180,,esp32-1,,,,,,,,,,,0,rtt=21ms code=2.04 Changed
+cmd_ack_ok,1798280341176,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280343169,,esp32-1,,,,,,,,,,,0,rtt=14ms code=2.04 Changed
+cmd_ack_ok,1798280345178,,esp32-1,,,,,,,,,,,0,rtt=21ms code=2.04 Changed
+cmd_ack_ok,1798280347169,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280349166,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280351171,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280353170,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280355165,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280357164,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280359176,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280361173,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280363183,,esp32-1,,,,,,,,,,,0,rtt=20ms code=2.04 Changed
+cmd_ack_ok,1798280365168,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280367170,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280369183,,esp32-1,,,,,,,,,,,0,rtt=23ms code=2.04 Changed
+cmd_ack_ok,1798280371178,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280373181,,esp32-1,,,,,,,,,,,0,rtt=16ms code=2.04 Changed
+cmd_ack_ok,1798280375180,,esp32-1,,,,,,,,,,,0,rtt=15ms code=2.04 Changed
+cmd_ack_ok,1798280377176,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280379175,,esp32-1,,,,,,,,,,,0,rtt=9ms code=2.04 Changed
+cmd_ack_ok,1798280381174,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280383183,,esp32-1,,,,,,,,,,,0,rtt=23ms code=2.04 Changed
+cmd_ack_ok,1798280385174,,esp32-1,,,,,,,,,,,0,rtt=15ms code=2.04 Changed
+cmd_ack_ok,1798280387167,,esp32-1,,,,,,,,,,,0,rtt=8ms code=2.04 Changed
+cmd_ack_ok,1798280389169,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280391172,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280393186,,esp32-1,,,,,,,,,,,0,rtt=22ms code=2.04 Changed
+cmd_ack_ok,1798280395171,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280397182,,esp32-1,,,,,,,,,,,0,rtt=24ms code=2.04 Changed
+cmd_ack_ok,1798280399166,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280401173,,esp32-1,,,,,,,,,,,0,rtt=16ms code=2.04 Changed
+cmd_ack_ok,1798280403173,,esp32-1,,,,,,,,,,,0,rtt=20ms code=2.04 Changed
+cmd_ack_ok,1798280405180,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280407173,,esp32-1,,,,,,,,,,,0,rtt=16ms code=2.04 Changed
+cmd_ack_ok,1798280409166,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280411177,,esp32-1,,,,,,,,,,,0,rtt=10ms code=2.04 Changed
+cmd_ack_ok,1798280413165,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280415178,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280417164,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280419165,,esp32-1,,,,,,,,,,,0,rtt=11ms code=2.04 Changed
+cmd_ack_ok,1798280421177,,esp32-1,,,,,,,,,,,0,rtt=12ms code=2.04 Changed
+cmd_ack_ok,1798280423189,,esp32-1,,,,,,,,,,,0,rtt=22ms code=2.04 Changed
+cmd_ack_ok,1798280425184,,esp32-1,,,,,,,,,,,0,rtt=21ms code=2.04 Changed
+cmd_ack_ok,1798280427183,,esp32-1,,,,,,,,,,,0,rtt=17ms code=2.04 Changed
+cmd_ack_ok,1798280429177,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280431178,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed
+cmd_ack_ok,1798280433180,,esp32-1,,,,,,,,,,,0,rtt=13ms code=2.04 Changed

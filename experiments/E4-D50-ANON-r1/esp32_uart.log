@@ -1,0 +1,550 @@
+1798105965302	ets Jul 29 2019 12:21:46
+1798105965302	
+1798105965302	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798105965302	configsip: 0, SPIWP:0xee
+1798105965302	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798105965302	mode:DIO, clock div:2
+1798105965302	load:0x3fff0040,len:6272
+1798105965327	load:0x40078000,len:15848
+1798105965328	load:0x40080400,len:3920
+1798105965328	entry 0x4008063c
+1798105965328	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798105965328	I (27) boot: compile time Dec  5 2026 09:55:16
+1798105965328	I (28) boot: Multicore bootloader
+1798105965328	I (29) boot: chip revision: v3.1
+1798105965342	>>> status
+1798105965350	I (31) boot.esp32: SPI Speed      : 40MHz
+1798105965350	I (35) boot.esp32: SPI Mode       : DIO
+1798105965350	I (39) boot.esp32: SPI Flash Size : 4MB
+1798105965350	I (42) boot: Enabling RNG early entropy source...
+1798105965350	I (47) boot: Partition Table:
+1798105965350	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798105965372	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798105965372	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798105965372	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798105965372	I (75) boot: End of partition table
+1798105965573	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798105965573	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798105965573	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798105965728	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798105965728	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798105965762	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798105965762	I (452) boot: Loaded app from partition at offset 0x10000
+1798105965762	I (452) boot: Disabling RNG early entropy source...
+1798105965762	I (463) cpu_start: Multicore app
+1798105965762	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798105965784	I (471) cpu_start: Pro cpu start user code
+1798105965784	I (471) cpu_start: cpu freq: 160000000 Hz
+1798105965784	I (473) app_init: Application information:
+1798105965784	I (477) app_init: Project name:     CoAP-M2
+1798105965784	I (481) app_init: App version:      1
+1798105965784	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798105965807	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798105965807	I (494) app_init: ESP-IDF:          6.0.0
+1798105965807	I (497) efuse_init: Min chip rev:     v0.0
+1798105965807	I (501) efuse_init: Max chip rev:     v3.99 
+1798105965807	I (505) efuse_init: Chip rev:         v3.1
+1798105965829	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798105965829	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798105965829	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798105965829	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798105965851	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798105965851	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798105965851	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798105965906	I (555) spi_flash: detected chip: generic
+1798105965906	I (559) spi_flash: flash io: dio
+1798105965906	I (563) main_task: Started on CPU0
+1798105965906	I (565) main_task: Calling app_main()
+1798105965906	I (600) wifi:wifi driver task: 3ffc8f64, prio:23, stack:6656, core=0
+1798105965906	I (616) wifi:wifi firmware version: 44738b4
+1798105965928	I (617) wifi:wifi certification version: v7.0
+1798105965928	I (617) wifi:config NVS flash: enabled
+1798105965928	I (617) wifi:config nano formatting: disabled
+1798105965928	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798105965928	I (626) wifi:Init static rx mgmt buffer num: 5
+1798105965950	I (630) wifi:Init management short buffer num: 32
+1798105965950	I (635) wifi:Init dynamic tx buffer num: 32
+1798105965950	I (639) wifi:Init static rx buffer size: 1600
+1798105965950	I (643) wifi:Init static rx buffer num: 10
+1798105965950	I (646) wifi:Init dynamic rx buffer num: 32
+1798105965950	I (652) wifi_init: rx ba win: 6
+1798105965972	I (653) wifi_init: accept mbox: 6
+1798105965972	I (656) wifi_init: tcpip mbox: 32
+1798105965972	I (659) wifi_init: udp mbox: 6
+1798105965972	I (662) wifi_init: tcp mbox: 6
+1798105965972	I (665) wifi_init: tcp tx win: 5760
+1798105965972	I (668) wifi_init: tcp rx win: 5760
+1798105965972	I (671) wifi_init: tcp mss: 1440
+1798105965972	I (674) wifi_init: WiFi IRAM OP enabled
+1798105966128	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798105966129	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798105966129	I (771) wifi:mode : sta (00:70:07:83:66:04)
+1798105966129	I (772) wifi:enable tsf
+1798105966129	I (775) wifi:Set ps type: 0, coexist: 0
+1798105966129	
+1798105966239	I (842) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798105966239	I (843) wifi:state: init -> auth (0xb0)
+1798105966239	I (914) wifi:state: auth -> assoc (0x0)
+1798105966239	I (923) wifi:state: assoc -> run (0x10)
+1798105966331	I (950) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798105966331	I (950) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -40
+1798105966331	I (956) wifi:pm start, type: 0
+1798105966332	
+1798105966332	I (956) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798105966532	I (1042) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798105966532	I (1043) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798105967285	I (1981) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798105967285	node=g01/esp32-1 boot=251 run=run1 state=idle seq=0/0
+1798105967285	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798105967345	>>> status
+1798105967354	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798105967354	Sẵn sàng, gõ help
+1798105967354	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798105967354	I (2003) main_task: Returned from app_main()
+1798105967376	node=g01/esp32-1 boot=251 run=run1 state=idle seq=0/0
+1798105967376	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798105967376	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798105967576	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798105969348	>>> status
+1798105969372	node=g01/esp32-1 boot=251 run=run1 state=idle seq=0/0
+1798105969372	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798105969372	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798105969572	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798105970775	I (5453) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798105970775	I (5458) SNTP: đã đồng bộ, epoch=1798105970
+1798105971350	>>> status
+1798105971375	node=g01/esp32-1 boot=251 run=run1 state=idle seq=0/0
+1798105971375	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798105971375	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798105971576	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798105993010	ets Jul 29 2019 12:21:46
+1798105993010	
+1798105993010	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798105993010	configsip: 0, SPIWP:0xee
+1798105993010	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798105993010	mode:DIO, clock div:2
+1798105993010	load:0x3fff0040,len:6272
+1798105993035	load:0x40078000,len:15848
+1798105993035	load:0x40080400,len:3920
+1798105993035	entry 0x4008063c
+1798105993035	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798105993035	I (27) boot: compile time Dec  5 2026 09:55:16
+1798105993035	I (28) boot: Multicore bootloader
+1798105993035	I (29) boot: chip revision: v3.1
+1798105993057	I (31) boot.esp32: SPI Speed      : 40MHz
+1798105993057	I (35) boot.esp32: SPI Mode       : DIO
+1798105993057	I (39) boot.esp32: SPI Flash Size : 4MB
+1798105993057	I (42) boot: Enabling RNG early entropy source...
+1798105993057	I (47) boot: Partition Table:
+1798105993057	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798105993079	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798105993079	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798105993079	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798105993079	I (75) boot: End of partition table
+1798105993280	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798105993280	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798105993280	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798105993436	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798105993436	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798105993469	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798105993469	I (452) boot: Loaded app from partition at offset 0x10000
+1798105993469	I (452) boot: Disabling RNG early entropy source...
+1798105993469	I (463) cpu_start: Multicore app
+1798105993469	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798105993492	I (471) cpu_start: Pro cpu start user code
+1798105993492	I (471) cpu_start: cpu freq: 160000000 Hz
+1798105993492	I (473) app_init: Application information:
+1798105993492	I (477) app_init: Project name:     CoAP-M2
+1798105993492	I (481) app_init: App version:      1
+1798105993492	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798105993514	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798105993514	I (494) app_init: ESP-IDF:          6.0.0
+1798105993514	I (497) efuse_init: Min chip rev:     v0.0
+1798105993514	I (501) efuse_init: Max chip rev:     v3.99 
+1798105993514	I (505) efuse_init: Chip rev:         v3.1
+1798105993536	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798105993536	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798105993536	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798105993536	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798105993558	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798105993558	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798105993558	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798105993613	I (555) spi_flash: detected chip: generic
+1798105993613	I (559) spi_flash: flash io: dio
+1798105993613	I (563) main_task: Started on CPU0
+1798105993613	I (565) main_task: Calling app_main()
+1798105993613	I (600) wifi:wifi driver task: 3ffc8f64, prio:23, stack:6656, core=0
+1798105993613	I (616) wifi:wifi firmware version: 44738b4
+1798105993635	I (617) wifi:wifi certification version: v7.0
+1798105993635	I (617) wifi:config NVS flash: enabled
+1798105993635	I (617) wifi:config nano formatting: disabled
+1798105993635	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798105993635	I (626) wifi:Init static rx mgmt buffer num: 5
+1798105993657	I (630) wifi:Init management short buffer num: 32
+1798105993657	I (635) wifi:Init dynamic tx buffer num: 32
+1798105993657	I (639) wifi:Init static rx buffer size: 1600
+1798105993657	I (643) wifi:Init static rx buffer num: 10
+1798105993657	I (646) wifi:Init dynamic rx buffer num: 32
+1798105993657	I (652) wifi_init: rx ba win: 6
+1798105993680	I (653) wifi_init: accept mbox: 6
+1798105993680	I (656) wifi_init: tcpip mbox: 32
+1798105993680	I (659) wifi_init: udp mbox: 6
+1798105993680	I (662) wifi_init: tcp mbox: 6
+1798105993680	I (665) wifi_init: tcp tx win: 5760
+1798105993680	I (668) wifi_init: tcp rx win: 5760
+1798105993680	I (671) wifi_init: tcp mss: 1440
+1798105993680	I (674) wifi_init: WiFi IRAM OP enabled
+1798105993777	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798105993777	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798105993777	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798105993777	I (771) wifi:enable tsf
+1798105993777	I (774) wifi:Set ps type: 0, coexist: 0
+1798105993777	
+1798105993908	I (783) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798105993908	I (784) wifi:state: init -> auth (0xb0)
+1798105993908	I (873) wifi:state: auth -> assoc (0x0)
+1798105993908	I (884) wifi:state: assoc -> run (0x10)
+1798105993980	I (911) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798105993980	I (912) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -44
+1798105993980	I (918) wifi:pm start, type: 0
+1798105993980	
+1798105993980	I (918) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798105994181	I (983) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798105994181	I (984) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798105995183	I (2033) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798105995183	Sẵn sàng, gõ help
+1798105995183	I (2040) main_task: Returned from app_main()
+1798105996587	I (3418) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798105996587	I (3422) SNTP: đã đồng bộ, epoch=1798105996
+1798105997990	>>> status
+1798105998016	node=g01/esp32-1 boot=252 run=run1 state=idle seq=0/0
+1798105998016	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798105998016	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798105998216	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798106001452	ets Jul 29 2019 12:21:46
+1798106001452	
+1798106001452	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798106001452	configsip: 0, SPIWP:0xee
+1798106001452	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798106001452	mode:DIO, clock div:2
+1798106001452	load:0x3fff0040,len:6272
+1798106001477	load:0x40078000,len:15848
+1798106001478	load:0x40080400,len:3920
+1798106001478	entry 0x4008063c
+1798106001478	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798106001478	I (27) boot: compile time Dec  5 2026 09:55:16
+1798106001478	I (28) boot: Multicore bootloader
+1798106001478	I (29) boot: chip revision: v3.1
+1798106001500	I (31) boot.esp32: SPI Speed      : 40MHz
+1798106001500	I (35) boot.esp32: SPI Mode       : DIO
+1798106001500	I (39) boot.esp32: SPI Flash Size : 4MB
+1798106001500	I (42) boot: Enabling RNG early entropy source...
+1798106001500	I (47) boot: Partition Table:
+1798106001500	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798106001522	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798106001522	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798106001522	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798106001522	I (75) boot: End of partition table
+1798106001723	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798106001723	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798106001723	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798106001878	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798106001878	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798106001912	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798106001912	I (452) boot: Loaded app from partition at offset 0x10000
+1798106001912	I (452) boot: Disabling RNG early entropy source...
+1798106001912	I (463) cpu_start: Multicore app
+1798106001912	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798106001934	I (471) cpu_start: Pro cpu start user code
+1798106001934	I (471) cpu_start: cpu freq: 160000000 Hz
+1798106001934	I (473) app_init: Application information:
+1798106001934	I (477) app_init: Project name:     CoAP-M2
+1798106001934	I (481) app_init: App version:      1
+1798106001934	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798106001956	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798106001956	I (494) app_init: ESP-IDF:          6.0.0
+1798106001956	I (497) efuse_init: Min chip rev:     v0.0
+1798106001956	I (501) efuse_init: Max chip rev:     v3.99 
+1798106001956	I (505) efuse_init: Chip rev:         v3.1
+1798106001978	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798106001978	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798106001978	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798106001978	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798106002001	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798106002001	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798106002001	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798106002055	I (555) spi_flash: detected chip: generic
+1798106002055	I (559) spi_flash: flash io: dio
+1798106002055	I (563) main_task: Started on CPU0
+1798106002055	I (565) main_task: Calling app_main()
+1798106002055	I (600) wifi:wifi driver task: 3ffc8f64, prio:23, stack:6656, core=0
+1798106002055	I (616) wifi:wifi firmware version: 44738b4
+1798106002077	I (617) wifi:wifi certification version: v7.0
+1798106002078	I (617) wifi:config NVS flash: enabled
+1798106002078	I (617) wifi:config nano formatting: disabled
+1798106002078	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798106002078	I (626) wifi:Init static rx mgmt buffer num: 5
+1798106002100	I (630) wifi:Init management short buffer num: 32
+1798106002100	I (635) wifi:Init dynamic tx buffer num: 32
+1798106002100	I (639) wifi:Init static rx buffer size: 1600
+1798106002100	I (643) wifi:Init static rx buffer num: 10
+1798106002100	I (646) wifi:Init dynamic rx buffer num: 32
+1798106002100	I (652) wifi_init: rx ba win: 6
+1798106002122	I (653) wifi_init: accept mbox: 6
+1798106002122	I (656) wifi_init: tcpip mbox: 32
+1798106002122	I (659) wifi_init: udp mbox: 6
+1798106002122	I (662) wifi_init: tcp mbox: 6
+1798106002122	I (665) wifi_init: tcp tx win: 5760
+1798106002122	I (668) wifi_init: tcp rx win: 5760
+1798106002122	I (671) wifi_init: tcp mss: 1440
+1798106002122	I (674) wifi_init: WiFi IRAM OP enabled
+1798106002276	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798106002276	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798106002276	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798106002276	I (771) wifi:enable tsf
+1798106002276	I (774) wifi:Set ps type: 0, coexist: 0
+1798106002276	
+1798106002402	I (840) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798106002402	I (841) wifi:state: init -> auth (0xb0)
+1798106002402	I (920) wifi:state: auth -> assoc (0x0)
+1798106002402	I (932) wifi:state: assoc -> run (0x10)
+1798106002479	I (963) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798106002479	I (964) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -39
+1798106002479	I (970) wifi:pm start, type: 0
+1798106002479	
+1798106002479	I (970) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798106002680	I (1040) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798106002680	I (1041) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798106003481	I (1997) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798106003481	Sẵn sàng, gõ help
+1798106003481	I (2005) main_task: Returned from app_main()
+1798106006433	>>> status
+1798106006459	node=g01/esp32-1 boot=253 run=run1 state=idle seq=0/0
+1798106006459	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798106006459	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798106006659	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798106007061	I (5455) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798106007061	I (5459) SNTP: đã đồng bộ, epoch=1798106006
+1798106008436	>>> status
+1798106008462	node=g01/esp32-1 boot=253 run=run1 state=idle seq=0/0
+1798106008462	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798106008462	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798106008662	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798106011895	ets Jul 29 2019 12:21:46
+1798106011896	
+1798106011896	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798106011896	configsip: 0, SPIWP:0xee
+1798106011896	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798106011896	mode:DIO, clock div:2
+1798106011896	load:0x3fff0040,len:6272
+1798106011921	load:0x40078000,len:15848
+1798106011921	load:0x40080400,len:3920
+1798106011921	entry 0x4008063c
+1798106011921	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798106011921	I (27) boot: compile time Dec  5 2026 09:55:16
+1798106011921	I (28) boot: Multicore bootloader
+1798106011921	I (29) boot: chip revision: v3.1
+1798106011943	I (31) boot.esp32: SPI Speed      : 40MHz
+1798106011943	I (35) boot.esp32: SPI Mode       : DIO
+1798106011943	I (39) boot.esp32: SPI Flash Size : 4MB
+1798106011943	I (42) boot: Enabling RNG early entropy source...
+1798106011943	I (47) boot: Partition Table:
+1798106011943	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798106011965	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798106011965	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798106011965	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798106011965	I (75) boot: End of partition table
+1798106012166	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798106012166	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798106012166	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798106012528	ets Jul 29 2019 12:21:46
+1798106012528	
+1798106012528	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798106012528	configsip: 0, SPIWP:0xee
+1798106012528	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798106012528	mode:DIO, clock div:2
+1798106012528	load:0x3fff0040,len:6272
+1798106012554	load:0x40078000,len:15848
+1798106012554	load:0x40080400,len:3920
+1798106012554	entry 0x4008063c
+1798106012554	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798106012554	I (27) boot: compile time Dec  5 2026 09:55:16
+1798106012554	I (28) boot: Multicore bootloader
+1798106012554	I (29) boot: chip revision: v3.1
+1798106012576	I (31) boot.esp32: SPI Speed      : 40MHz
+1798106012576	I (35) boot.esp32: SPI Mode       : DIO
+1798106012576	I (39) boot.esp32: SPI Flash Size : 4MB
+1798106012576	I (42) boot: Enabling RNG early entropy source...
+1798106012576	I (47) boot: Partition Table:
+1798106012576	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798106012598	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798106012598	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798106012598	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798106012598	I (75) boot: End of partition table
+1798106012798	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798106012798	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798106012798	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798106012954	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798106012954	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798106012988	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798106012988	I (452) boot: Loaded app from partition at offset 0x10000
+1798106012988	I (452) boot: Disabling RNG early entropy source...
+1798106012988	I (463) cpu_start: Multicore app
+1798106012988	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798106013010	I (471) cpu_start: Pro cpu start user code
+1798106013010	I (471) cpu_start: cpu freq: 160000000 Hz
+1798106013011	I (473) app_init: Application information:
+1798106013011	I (477) app_init: Project name:     CoAP-M2
+1798106013011	I (481) app_init: App version:      1
+1798106013011	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798106013033	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798106013033	I (494) app_init: ESP-IDF:          6.0.0
+1798106013033	I (497) efuse_init: Min chip rev:     v0.0
+1798106013033	I (501) efuse_init: Max chip rev:     v3.99 
+1798106013033	I (505) efuse_init: Chip rev:         v3.1
+1798106013055	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798106013055	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798106013056	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798106013056	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798106013078	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798106013078	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798106013078	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798106013132	I (555) spi_flash: detected chip: generic
+1798106013132	I (559) spi_flash: flash io: dio
+1798106013132	I (563) main_task: Started on CPU0
+1798106013132	I (565) main_task: Calling app_main()
+1798106013132	I (600) wifi:wifi driver task: 3ffc8f64, prio:23, stack:6656, core=0
+1798106013132	I (616) wifi:wifi firmware version: 44738b4
+1798106013155	I (617) wifi:wifi certification version: v7.0
+1798106013155	I (617) wifi:config NVS flash: enabled
+1798106013155	I (617) wifi:config nano formatting: disabled
+1798106013155	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798106013155	I (626) wifi:Init static rx mgmt buffer num: 5
+1798106013176	I (630) wifi:Init management short buffer num: 32
+1798106013176	I (635) wifi:Init dynamic tx buffer num: 32
+1798106013176	I (639) wifi:Init static rx buffer size: 1600
+1798106013176	I (643) wifi:Init static rx buffer num: 10
+1798106013176	I (646) wifi:Init dynamic rx buffer num: 32
+1798106013176	I (652) wifi_init: rx ba win: 6
+1798106013199	I (653) wifi_init: accept mbox: 6
+1798106013199	I (656) wifi_init: tcpip mbox: 32
+1798106013199	I (659) wifi_init: udp mbox: 6
+1798106013199	I (662) wifi_init: tcp mbox: 6
+1798106013199	I (665) wifi_init: tcp tx win: 5760
+1798106013199	I (668) wifi_init: tcp rx win: 5760
+1798106013199	I (671) wifi_init: tcp mss: 1440
+1798106013199	I (674) wifi_init: WiFi IRAM OP enabled
+1798106013336	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798106013336	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798106013336	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798106013336	I (771) wifi:enable tsf
+1798106013336	I (775) wifi:Set ps type: 0, coexist: 0
+1798106013336	
+1798106013536	I (822) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798106013536	I (823) wifi:state: init -> auth (0xb0)
+1798106013536	I (908) wifi:state: auth -> assoc (0x0)
+1798106013536	I (918) wifi:state: assoc -> run (0x10)
+1798106013779	ets Jul 29 2019 12:21:46
+1798106013779	
+1798106013779	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798106013779	configsip: 0, SPIWP:0xee
+1798106013779	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798106013779	mode:DIO, clock div:2
+1798106013779	load:0x3fff0040,len:6272
+1798106013804	load:0x40078000,len:15848
+1798106013804	load:0x40080400,len:3920
+1798106013804	entry 0x4008063c
+1798106013804	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798106013804	I (27) boot: compile time Dec  5 2026 09:55:16
+1798106013805	I (28) boot: Multicore bootloader
+1798106013805	I (29) boot: chip revision: v3.1
+1798106013827	I (31) boot.esp32: SPI Speed      : 40MHz
+1798106013827	I (35) boot.esp32: SPI Mode       : DIO
+1798106013827	I (39) boot.esp32: SPI Flash Size : 4MB
+1798106013827	I (42) boot: Enabling RNG early entropy source...
+1798106013827	I (47) boot: Partition Table:
+1798106013827	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798106013849	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798106013849	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798106013849	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798106013849	I (75) boot: End of partition table
+1798106014050	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798106014050	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798106014050	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798106014205	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798106014205	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798106014239	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798106014239	I (452) boot: Loaded app from partition at offset 0x10000
+1798106014239	I (452) boot: Disabling RNG early entropy source...
+1798106014239	I (463) cpu_start: Multicore app
+1798106014239	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798106014261	I (471) cpu_start: Pro cpu start user code
+1798106014261	I (471) cpu_start: cpu freq: 160000000 Hz
+1798106014261	I (473) app_init: Application information:
+1798106014261	I (477) app_init: Project name:     CoAP-M2
+1798106014261	I (481) app_init: App version:      1
+1798106014261	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798106014284	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798106014284	I (494) app_init: ESP-IDF:          6.0.0
+1798106014284	I (497) efuse_init: Min chip rev:     v0.0
+1798106014284	I (501) efuse_init: Max chip rev:     v3.99 
+1798106014284	I (505) efuse_init: Chip rev:         v3.1
+1798106014306	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798106014306	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798106014306	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798106014306	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798106014328	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798106014328	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798106014328	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798106014383	I (555) spi_flash: detected chip: generic
+1798106014383	I (559) spi_flash: flash io: dio
+1798106014383	I (563) main_task: Started on CPU0
+1798106014383	I (565) main_task: Calling app_main()
+1798106014383	I (600) wifi:wifi driver task: 3ffc8f64, prio:23, stack:6656, core=0
+1798106014383	I (616) wifi:wifi firmware version: 44738b4
+1798106014405	I (617) wifi:wifi certification version: v7.0
+1798106014405	I (617) wifi:config NVS flash: enabled
+1798106014405	I (617) wifi:config nano formatting: disabled
+1798106014405	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798106014405	I (626) wifi:Init static rx mgmt buffer num: 5
+1798106014427	I (630) wifi:Init management short buffer num: 32
+1798106014427	I (635) wifi:Init dynamic tx buffer num: 32
+1798106014427	I (639) wifi:Init static rx buffer size: 1600
+1798106014427	I (643) wifi:Init static rx buffer num: 10
+1798106014427	I (646) wifi:Init dynamic rx buffer num: 32
+1798106014427	I (652) wifi_init: rx ba win: 6
+1798106014449	I (653) wifi_init: accept mbox: 6
+1798106014449	I (656) wifi_init: tcpip mbox: 32
+1798106014449	I (659) wifi_init: udp mbox: 6
+1798106014449	I (662) wifi_init: tcp mbox: 6
+1798106014449	I (665) wifi_init: tcp tx win: 5760
+1798106014449	I (668) wifi_init: tcp rx win: 5760
+1798106014449	I (671) wifi_init: tcp mss: 1440
+1798106014450	I (674) wifi_init: WiFi IRAM OP enabled
+1798106014564	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798106014564	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798106014564	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798106014564	I (771) wifi:enable tsf
+1798106014564	I (775) wifi:Set ps type: 0, coexist: 0
+1798106014564	
+1798106014628	I (801) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798106014628	I (802) wifi:state: init -> auth (0xb0)
+1798106014628	I (824) wifi:state: auth -> assoc (0x0)
+1798106014628	I (836) wifi:state: assoc -> run (0x10)
+1798106014665	I (862) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798106014665	I (863) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -39
+1798106014665	I (868) wifi:pm start, type: 0
+1798106014665	
+1798106014665	I (869) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798106014866	I (899) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798106014866	I (899) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798106015668	I (1892) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798106015668	Sẵn sàng, gõ help
+1798106015668	I (1900) main_task: Returned from app_main()
+1798106015868	I (2012) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798106015868	I (2015) SNTP: đã đồng bộ, epoch=1798106015
+1798106016875	>>> status
+1798106016900	node=g01/esp32-1 boot=255 run=run1 state=idle seq=0/0
+1798106016900	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798106016900	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798106017101	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0

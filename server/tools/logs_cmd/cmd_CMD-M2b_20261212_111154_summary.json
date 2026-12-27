@@ -1,0 +1,43 @@
+{
+  "run": "CMD-M2b",
+  "commands_new": 10,
+  "commands_total": 12,
+  "status_first_ack": {},
+  "status_all_acks": {},
+  "by_kind": {
+    "new": {
+      "no_ack": 10
+    },
+    "stale": {
+      "no_ack": 2
+    }
+  },
+  "no_ack": [
+    "g01-000031",
+    "g01-000032",
+    "g01-000033",
+    "g01-000034",
+    "g01-000035",
+    "g01-000034-s",
+    "g01-000036",
+    "g01-000037",
+    "g01-000038",
+    "g01-000039",
+    "g01-000040",
+    "g01-000039-s"
+  ],
+  "dup_acks": 0,
+  "unknown_acks": 0,
+  "latency_ms_applied": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "final_state": {
+    "highest_applied_ver": null,
+    "led_of_highest_applied": null,
+    "last_sent_ver": 40,
+    "last_sent_led": 0
+  }
+}

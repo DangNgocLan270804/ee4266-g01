@@ -1,0 +1,31 @@
+{
+  "run": "E5-A-BQ1-r1",
+  "t_start_ms": 1798278639002.624,
+  "logger_client_id": "ee4266-g01-logger",
+  "topic": "ee4266/g01/#",
+  "suback": {
+    "granted_qos": [
+      2
+    ],
+    "ok": true,
+    "t_ms": 1798277364020.075
+  },
+  "python": "3.12.9",
+  "paho": "2.2.0",
+  "clock_before": {
+    "ok": true,
+    "rtt_min_ms": 0.683,
+    "offset_ms": 0.834,
+    "err_bound_ms": 1.175,
+    "limit_ms": 15.0
+  },
+  "clock_after": {
+    "ok": true,
+    "rtt_min_ms": 0.528,
+    "offset_ms": 0.573,
+    "err_bound_ms": 0.837,
+    "limit_ms": 15.0
+  },
+  "t_stop_ms": 1798278932404.561,
+  "raw_lines": 216
+}

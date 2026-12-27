@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-EE4266 – Tóm tắt nhanh log thô của logger (raw_*.jsonl) để tự kiểm tra trước M1.
+EE4266 – Tóm tắt nhanh log thô của logger (raw_*.jsonl): đếm mẫu, thiếu, trùng, THỨ TỰ tới,
+độ trễ đầu-cuối (p50/p95/max). Dùng cho M1 và kiểm tra store-and-forward ở M2.
 
 Không sửa file log thô. Nếu có --dedup-out thì ghi tập dữ liệu ĐÃ LOẠI TRÙNG ra file riêng
 (F7: loại trùng làm ở bước phân tích, ghi ra tập dữ liệu riêng).
@@ -24,7 +25,8 @@ def main():
     a = ap.parse_args()
 
     per_run = collections.defaultdict(lambda: {'lines': 0, 'keys': collections.Counter(), 'dup_flag': 0,
-                                                'retain': 0, 'qos': collections.Counter(), 'boots': set(), 'devs': set()})
+                                                'retain': 0, 'qos': collections.Counter(), 'boots': set(), 'devs': set(),
+                                                'arrival': []})
     other = collections.Counter()
     first = {}
     for path in a.raw:
@@ -49,6 +51,7 @@ def main():
                 s['devs'].add(p['dev'])
                 if key not in first:
                     first[key] = rec
+                    s['arrival'].append((rec['t_recv_ms'], p['seq'], rec['t_recv_ms'] - p['ts']))
 
     for run, s in sorted(per_run.items()):
         uniq = len(s['keys'])
@@ -61,6 +64,18 @@ def main():
         print(f'   bản trùng tới logger: {dups}   (cờ DUP=1: {s["dup_flag"]}, RETAIN=1: {s["retain"]})')
         print(f'   QoS nhận            : {dict(s["qos"])}')
         print(f'   seq bị thiếu        : {len(missing)} {missing[:20]}{" ..." if len(missing) > 20 else ""}')
+        arr = sorted(s['arrival'])                       # theo thời điểm tới logger
+        inversions, hi = [], 0
+        for _, seq, _ in arr:
+            if seq < hi:
+                inversions.append(seq)
+            hi = max(hi, seq)
+        print(f'   tới SAI thứ tự      : {len(inversions)} {inversions[:20]}  (mẫu tới sau một seq lớn hơn)')
+        lat = sorted(x[2] for x in arr)
+        if lat:
+            q = lambda p: lat[max(0, min(len(lat) - 1, int(round(p / 100 * len(lat) + 0.5)) - 1))]
+            print(f'   độ trễ t_recv−ts (ms): p50 {q(50):.1f}  p95 {q(95):.1f}  max {lat[-1]:.1f}'
+                  f'   (chỉ hợp lệ khi đồng hồ đạt mục 6.7)')
         if len(s['boots']) > 1:
             print(f'   !! boot thay đổi giữa lượt {sorted(s["boots"])} -> lượt LỖI (mục 5.1)')
     if other:

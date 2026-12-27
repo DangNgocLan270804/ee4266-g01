@@ -1,0 +1,3 @@
+{"t_ms":1798106086121.54,"event":"run_start","run":"E4-D50-ANON-r2","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E4-D50-ANON-r2"}
+{"t_ms":1798106104252.73,"event":"ctl_ack","run":"E4-D50-ANON-r2","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.486,"offset_ms":0.7,"err_bound_ms":0.943,"limit_ms":15.0}}
+{"t_ms":1798106411487.563,"event":"run_stop","run":"E4-D50-ANON-r2"}

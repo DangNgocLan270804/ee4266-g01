@@ -1,0 +1,143 @@
+{
+  "run": "E2-L20-ACON-r1",
+  "exp": "E2",
+  "cond": "L20",
+  "rep": 1,
+  "mode": "A-CON",
+  "valid": true,
+  "notes": [],
+  "cfg": {
+    "proto": "coap",
+    "run": "E2-L20-ACON-r1",
+    "run_dir": "/home/raider/Documents/EE4266/Gateway/m3_scripts/experiments/E2-L20-ACON-r1",
+    "seed": 42,
+    "mode": "con",
+    "n": 200,
+    "warmup": 10,
+    "drain": 120,
+    "tail": 30,
+    "netem": {
+      "wifi_out": "loss 20%",
+      "wifi_in": "loss 20%",
+      "up_out": "",
+      "up_in": ""
+    },
+    "e5": {
+      "mode": "",
+      "cut_at": 60,
+      "duration": 60
+    },
+    "firmware": {
+      "ack_timeout_ms": 2000,
+      "max_retransmit": 4,
+      "nstart": 1
+    },
+    "uart_cmds": {
+      "con": [
+        "mode con"
+      ],
+      "non": [
+        "mode non"
+      ],
+      "qos0": [
+        "mode mqtt",
+        "qos 0"
+      ],
+      "qos1": [
+        "mode mqtt",
+        "qos 1"
+      ],
+      "qos2": [
+        "mode mqtt",
+        "qos 2"
+      ]
+    },
+    "if_wifi": "wlo1",
+    "if_up": "enp2s0",
+    "up_cidr": "192.168.100.1/24",
+    "esp_port": "/dev/ttyUSB0",
+    "esp_ip": "",
+    "server_ip": "192.168.100.2",
+    "bridge_dir": "/home/raider/Documents/EE4266/Gateway/bridge"
+  },
+  "e5_events": {},
+  "clock_before": {
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.529,
+      "offset_ms": 1.237,
+      "err_bound_ms": 1.501,
+      "limit_ms": 15.0
+    },
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 10.118,
+      "offset_ms": -8.843,
+      "err_bound_ms": 13.902,
+      "n_ok": 10
+    }
+  },
+  "clock_after": {
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 7.864,
+      "offset_ms": -2.973,
+      "err_bound_ms": 6.905,
+      "n_ok": 10
+    },
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.512,
+      "offset_ms": 0.363,
+      "err_bound_ms": 0.619,
+      "limit_ms": 15.0
+    }
+  },
+  "t_begin_ms": 1798102163423,
+  "boot_start": 235,
+  "esp_ip": "10.42.0.157",
+  "window_ms": [
+    1798102259042,
+    1798102579042
+  ],
+  "counters": {
+    "generated": 200,
+    "enqueued": 200,
+    "dropped_src": 0,
+    "send_ok": 200,
+    "send_fail": 0,
+    "queue_max": 99
+  },
+  "firmware": {
+    "ack_timeout_ms": "2000",
+    "max_retransmit": "4",
+    "nstart": "1",
+    "run": "E2-L20-ACON-r1",
+    "dev": "esp32-1",
+    "boot": "235",
+    "mode": "CON",
+    "random_factor_x1000": "1500",
+    "queue_len": "100",
+    "drain_ms": "180000",
+    "period_us": "1000000"
+  },
+  "firmware_declared_only": [],
+  "boot_end": 235,
+  "gateway_clock_step_ms": 0.0,
+  "t_end_ms": 1798102616276,
+  "logger_granted_qos": [
+    2
+  ],
+  "bridge": {
+    "client_id": "ee4266-g01-gw-bridge",
+    "clean_session": 0,
+    "keepalive_s": 30,
+    "qos_pub": 1,
+    "queue_max": 500,
+    "full_policy": "drop_oldest",
+    "backoff_s": [
+      1,
+      8
+    ]
+  }
+}

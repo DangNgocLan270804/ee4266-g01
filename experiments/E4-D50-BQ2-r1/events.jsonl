@@ -1,0 +1,3 @@
+{"t_ms":1798125841661.074,"event":"run_start","run":"E4-D50-BQ2-r1","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E4-D50-BQ2-r1"}
+{"t_ms":1798125859782.979,"event":"ctl_ack","run":"E4-D50-BQ2-r1","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.614,"offset_ms":0.724,"err_bound_ms":1.031,"limit_ms":15.0}}
+{"t_ms":1798126132124.841,"event":"run_stop","run":"E4-D50-BQ2-r1"}

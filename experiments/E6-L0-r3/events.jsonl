@@ -1,0 +1,3 @@
+{"t_ms":1798280162351.542,"event":"run_start","run":"E6-L0-r3","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E6-L0-r3"}
+{"t_ms":1798280180514.052,"event":"ctl_ack","run":"E6-L0-r3","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.705,"offset_ms":0.755,"err_bound_ms":1.107,"limit_ms":15.0}}
+{"t_ms":1798280478698.847,"event":"run_stop","run":"E6-L0-r3"}

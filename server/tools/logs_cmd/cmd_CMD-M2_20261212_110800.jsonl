@@ -1,0 +1,31 @@
+{"type": "connect", "t_ms": 1797048480917.9055, "rc": "Success", "session_present": true}
+{"type": "suback", "t_ms": 1797048480917.9055, "granted_qos": [1]}
+{"type": "start", "t_ms": 1797048480917.9055, "run": "CMD-M2", "group": "g01", "dev": "esp32-1", "count": 10, "period_s": 2.0, "ttl_ms": 10000, "dup_every": 4, "stale_every": 5, "client_id": "ee4266-g01-cmd", "first_ver": 11}
+{"type": "send", "t_send_ms": 1797048480917.9055, "mid": 2, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000011", "ver": 11, "ts": 1797048480917, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048480917.9055, "mid": 2, "cmd_id": "g01-000011"}
+{"type": "send", "t_send_ms": 1797048482919.769, "mid": 3, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000012", "ver": 12, "ts": 1797048482919, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048482919.769, "mid": 3, "cmd_id": "g01-000012"}
+{"type": "send", "t_send_ms": 1797048484922.025, "mid": 4, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000013", "ver": 13, "ts": 1797048484922, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048484923.5955, "mid": 4, "cmd_id": "g01-000013"}
+{"type": "send", "t_send_ms": 1797048486923.6975, "mid": 5, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000014", "ver": 14, "ts": 1797048486923, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048486923.6975, "mid": 5, "cmd_id": "g01-000014"}
+{"type": "send", "t_send_ms": 1797048487224.8325, "mid": 6, "kind": "dup", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000014", "ver": 14, "ts": 1797048487224, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048487224.8325, "mid": 6, "cmd_id": "g01-000014"}
+{"type": "send", "t_send_ms": 1797048488914.0415, "mid": 7, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000015", "ver": 15, "ts": 1797048488914, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048488914.0415, "mid": 7, "cmd_id": "g01-000015"}
+{"type": "send", "t_send_ms": 1797048489215.89, "mid": 8, "kind": "stale", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000014-s", "ver": 14, "ts": 1797048489215, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048489215.89, "mid": 8, "cmd_id": "g01-000014-s"}
+{"type": "send", "t_send_ms": 1797048490921.456, "mid": 9, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000016", "ver": 16, "ts": 1797048490921, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048490922.0986, "mid": 9, "cmd_id": "g01-000016"}
+{"type": "send", "t_send_ms": 1797048492922.95, "mid": 10, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000017", "ver": 17, "ts": 1797048492922, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048492924.5332, "mid": 10, "cmd_id": "g01-000017"}
+{"type": "send", "t_send_ms": 1797048494924.6333, "mid": 11, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000018", "ver": 18, "ts": 1797048494924, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048494924.6333, "mid": 11, "cmd_id": "g01-000018"}
+{"type": "send", "t_send_ms": 1797048495226.8013, "mid": 12, "kind": "dup", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000018", "ver": 18, "ts": 1797048495226, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048495229.094, "mid": 12, "cmd_id": "g01-000018"}
+{"type": "send", "t_send_ms": 1797048496916.464, "mid": 13, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000019", "ver": 19, "ts": 1797048496916, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048496916.464, "mid": 13, "cmd_id": "g01-000019"}
+{"type": "send", "t_send_ms": 1797048498917.8088, "mid": 14, "kind": "new", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000020", "ver": 20, "ts": 1797048498917, "ttl_ms": 10000, "led": 0}}
+{"type": "puback", "t_ms": 1797048498917.8088, "mid": 14, "cmd_id": "g01-000020"}
+{"type": "send", "t_send_ms": 1797048499223.176, "mid": 15, "kind": "stale", "topic": "ee4266/g01/esp32-1/cmd/led", "payload": {"cmd_id": "g01-000019-s", "ver": 19, "ts": 1797048499223, "ttl_ms": 10000, "led": 1}}
+{"type": "puback", "t_ms": 1797048499223.176, "mid": 15, "cmd_id": "g01-000019-s"}

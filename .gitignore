@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.venv/
+# log thô chạy thử trên máy (log thật của từng lượt để trong experiments/)
+server/logger/logs/
+# pcap tạm khi thử (pcap thật để trong experiments/<run>/)
+gateway/captures/
+# ESP-IDF
+firmware/**/build/
+firmware/**/sdkconfig.old

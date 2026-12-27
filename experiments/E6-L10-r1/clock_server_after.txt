@@ -1,0 +1,26 @@
+# EE4266 – do lech dong ho Server so voi 192.168.100.1, luc 2026-12-26T17:27:59+0700
+> w32tm /query /status
+Leap Indicator: 0(no warning)
+Stratum: 11 (secondary reference - syncd by (S)NTP)
+Precision: -23 (119.209ns per tick)
+Root Delay: 0.0000000s
+Root Dispersion: 10.0000000s
+ReferenceId: 0xC0A86401 (source IP:  192.168.100.1)
+Last Successful Sync Time: 12/26/2026 5:27:09 PM
+Source: 192.168.100.1,0x9 
+Poll Interval: 6 (64s)
+> w32tm /stripchart /computer:192.168.100.1 /samples:10
+Tracking 192.168.100.1 [192.168.100.1:123].
+Collecting 10 samples.
+The current time is 12/26/2026 5:27:59 PM.
+17:27:59, d:+00.0006952s o:+00.0009047s  [                           *                           ]
+17:28:01, d:+00.0008416s o:+00.0010815s  [                           *                           ]
+17:28:03, d:+00.0011702s o:+00.0012974s  [                           *                           ]
+17:28:05, d:+00.0014083s o:+00.0009682s  [                           *                           ]
+17:28:07, d:+00.0011136s o:+00.0011955s  [                           *                           ]
+17:28:09, d:+00.0010957s o:+00.0012768s  [                           *                           ]
+17:28:11, d:+00.0015046s o:+00.0009864s  [                           *                           ]
+17:28:13, d:+00.0012133s o:+00.0002832s  [                           *                           ]
+17:28:15, d:+00.0015122s o:+00.0003800s  [                           *                           ]
+17:28:17, d:+00.0010842s o:+00.0003754s  [                           *                           ]
+TOM TAT: RTT_min = 0.70 ms, offset tai RTT_min = 0.90 ms, sai so bao thu = |offset| + RTT_min/2 = 1.25 ms => DAT

@@ -1,0 +1,134 @@
+{
+  "run": "E3-L10-BQ1-r1",
+  "exp": "E3",
+  "cond": "L10",
+  "rep": 1,
+  "mode": "B-Q1",
+  "valid": true,
+  "notes": [],
+  "cfg": {
+    "proto": "mqtt",
+    "run": "E3-L10-BQ1-r1",
+    "run_dir": "/home/raider/Documents/EE4266/Gateway/m3_scripts/experiments/E3-L10-BQ1-r1",
+    "seed": 42,
+    "mode": "qos1",
+    "n": 200,
+    "warmup": 10,
+    "drain": 120,
+    "tail": 30,
+    "netem": {
+      "wifi_out": "",
+      "wifi_in": "",
+      "up_out": "loss 10%",
+      "up_in": "loss 10%"
+    },
+    "e5": {
+      "mode": "",
+      "cut_at": 60,
+      "duration": 60
+    },
+    "firmware": {
+      "keepalive": 30,
+      "clean_session": 0,
+      "outbox_expired_ms": 300000,
+      "retransmit_ms": 1000
+    },
+    "uart_cmds": {
+      "con": [
+        "mode con"
+      ],
+      "non": [
+        "mode non"
+      ],
+      "qos0": [
+        "qos 0"
+      ],
+      "qos1": [
+        "qos 1"
+      ],
+      "qos2": [
+        "qos 2"
+      ]
+    },
+    "if_wifi": "wlo1",
+    "if_up": "enp2s0",
+    "up_cidr": "192.168.100.1/24",
+    "esp_port": "/dev/ttyUSB0",
+    "esp_ip": "",
+    "server_ip": "192.168.100.2",
+    "bridge_dir": "/home/raider/Documents/EE4266/Gateway/bridge"
+  },
+  "e5_events": {},
+  "clock_before": {
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.486,
+      "offset_ms": 0.445,
+      "err_bound_ms": 0.688,
+      "limit_ms": 15.0
+    },
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 10.144,
+      "offset_ms": -1.418,
+      "err_bound_ms": 6.49,
+      "n_ok": 10
+    }
+  },
+  "clock_after": {
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 6.95,
+      "offset_ms": -1.141,
+      "err_bound_ms": 4.616,
+      "n_ok": 10
+    },
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.492,
+      "offset_ms": 0.468,
+      "err_bound_ms": 0.714,
+      "limit_ms": 15.0
+    }
+  },
+  "t_begin_ms": 1798120697784,
+  "boot_start": 60,
+  "esp_ip": "10.42.0.145",
+  "window_ms": [
+    1798120735263,
+    1798120935391
+  ],
+  "counters": {
+    "generated": 200,
+    "enqueued": 200,
+    "dropped_src": 0,
+    "send_ok": 200,
+    "send_fail": 0,
+    "queue_max": 1
+  },
+  "firmware": {
+    "keepalive": "30",
+    "clean_session": "0",
+    "outbox_expired_ms": 300000,
+    "retransmit_ms": "1000",
+    "run": "E3-L10-BQ1-r1",
+    "dev": "esp32-1",
+    "boot": "60",
+    "qos": "1",
+    "queue_len": "100",
+    "broker": "mqtt://192.168.100.2:1883"
+  },
+  "firmware_declared_only": [
+    "outbox_expired_ms"
+  ],
+  "boot_end": 60,
+  "gateway_clock_step_ms": -0.0,
+  "t_end_ms": 1798120970431,
+  "logger_granted_qos": [
+    2
+  ],
+  "mqtt": {
+    "client_id": "g01-esp32-1",
+    "path": "xuyên NAT của Gateway, không qua bridge"
+  }
+}

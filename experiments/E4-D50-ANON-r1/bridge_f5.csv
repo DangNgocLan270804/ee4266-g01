@@ -1,0 +1,1 @@
+event,ts_event_ms,run,dev,boot,seq,ts_src_ms,coap_mtype,coap_mid,t_accept,t_pub_submit,t_puback,gw_dwell_ms,attempts,queue_len,note

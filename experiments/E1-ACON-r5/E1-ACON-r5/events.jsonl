@@ -1,0 +1,5 @@
+{"t_ms":1797171551649.054,"event":"run_start","run":"E1-ACON-r5","dir":"C:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E1-ACON-r5"}
+{"t_ms":1797171569795.232,"event":"ctl_ack","run":"E1-ACON-r5","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.617,"offset_ms":0.84,"err_bound_ms":1.149,"limit_ms":15.0}}
+{"t_ms":1797171591773.754,"event":"run_stop","run":"E1-ACON-r5"}
+{"t_ms":1797172556903.063,"event":"run_start","run":"E1-ACON-r5","dir":"C:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E1-ACON-r5"}
+{"t_ms":1797172575019.395,"event":"ctl_ack","run":"E1-ACON-r5","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.435,"offset_ms":0.879,"err_bound_ms":1.097,"limit_ms":15.0}}

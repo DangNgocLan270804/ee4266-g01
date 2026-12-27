@@ -1,0 +1,5 @@
+Capturing on 'wlo1' and 'enp2s0'
+File: -
+Packets captured: 1180
+Packets received/dropped on interface 'wlo1': 577/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)
+Packets received/dropped on interface 'enp2s0': 603/0 (pcap:0/dumpcap:0/flushed:0/ps_ifdrop:0) (100.0%)

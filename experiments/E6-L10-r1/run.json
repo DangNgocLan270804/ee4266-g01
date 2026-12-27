@@ -1,0 +1,163 @@
+{
+  "run": "E6-L10-r1",
+  "exp": "E6",
+  "cond": "L10",
+  "rep": 1,
+  "mode": "C-PUT",
+  "valid": true,
+  "notes": [],
+  "cfg": {
+    "proto": "coap",
+    "run": "E6-L10-r1",
+    "run_dir": "/home/raider/Documents/EE4266/Gateway/m3_scripts/experiments/E6-L10-r1",
+    "seed": 42,
+    "mode": "put",
+    "n": 100,
+    "warmup": 10,
+    "drain": 90,
+    "tail": 0,
+    "netem": {
+      "wifi_out": "loss 10%",
+      "wifi_in": "loss 10%",
+      "up_out": "",
+      "up_in": ""
+    },
+    "e5": {
+      "mode": "",
+      "cut_at": 60,
+      "duration": 60
+    },
+    "firmware": {
+      "ack_timeout_ms": 2000,
+      "max_retransmit": 4,
+      "nstart": 1
+    },
+    "uart_cmds": {
+      "put": [
+        "mode con"
+      ]
+    },
+    "if_wifi": "wlo1",
+    "if_up": "enp2s0",
+    "up_cidr": "192.168.100.1/24",
+    "esp_port": "/dev/ttyUSB0",
+    "esp_ip": "",
+    "server_ip": "192.168.100.2",
+    "bridge_dir": "/home/raider/Documents/EE4266/Gateway/bridge",
+    "reset": true,
+    "cell": {
+      "exp": "E6",
+      "cond": "L10",
+      "rep": 1
+    },
+    "e6": {
+      "ten_luot": "E6-L10-r1",
+      "kieu_test": "chuan_100",
+      "so_lenh": 100,
+      "nhip_gui_giay": 2.0,
+      "ttl_ms": 10000,
+      "ver_bat_dau": 1,
+      "drain_giay": 90,
+      "tail_giay": 20
+    }
+  },
+  "e5_events": {},
+  "clock_before": {
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.753,
+      "offset_ms": 0.885,
+      "err_bound_ms": 1.262,
+      "limit_ms": 15.0
+    },
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 8.446,
+      "offset_ms": -8.678,
+      "err_bound_ms": 12.901,
+      "n_ok": 10
+    }
+  },
+  "clock_after": {
+    "esp": {
+      "ok": true,
+      "rtt_min_ms": 10.561,
+      "offset_ms": -2.55,
+      "err_bound_ms": 7.83,
+      "n_ok": 10
+    },
+    "srv": {
+      "ok": true,
+      "rtt_min_ms": 0.695,
+      "offset_ms": 0.905,
+      "err_bound_ms": 1.252,
+      "limit_ms": 15.0
+    }
+  },
+  "t_begin_ms": 1798280561819,
+  "boot_start": 304,
+  "esp_ip": "10.42.0.157",
+  "window_ms": [
+    1798280653306,
+    1798280872123
+  ],
+  "counters": {
+    "sent": 100,
+    "acked": 100
+  },
+  "esp32_uart_status_final": "node=g01/esp32-1 boot=304 run=E6-L10-r1-warmup state=idle seq=10/10\nwifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1\ngenerated=10 enqueued=10 dropped_src=0 send_ok=10 send_fail=0 queue_max=8 queue=0\nled=0 last_ver=100 | lệnh: applied=98 duplicate=8 stale=0 expired=0 malformed=0",
+  "firmware": {
+    "ack_timeout_ms": 2000,
+    "max_retransmit": 4,
+    "nstart": 1,
+    "boot": 304
+  },
+  "firmware_declared_only": [
+    "ack_timeout_ms",
+    "max_retransmit",
+    "nstart"
+  ],
+  "boot_end": 304,
+  "gateway_clock_step_ms": -0.001,
+  "t_end_ms": 1798280878852,
+  "logger_granted_qos": [
+    2
+  ],
+  "bridge": {
+    "client_id": "ee4266-g01-gw-bridge",
+    "clean_session": 0,
+    "keepalive_s": 30,
+    "qos_pub": 1,
+    "queue_max": 500,
+    "full_policy": "drop_oldest",
+    "backoff_s": [
+      1,
+      8
+    ]
+  },
+  "run_id": "E6-L10-r1_20261226_172413",
+  "e6_summary": {
+    "run_id": "E6-L10-r1_20261226_172413",
+    "ten_luot": "E6-L10-r1",
+    "sent": 100,
+    "acked": 100,
+    "missing": 0,
+    "applied": 92,
+    "duplicate": 6,
+    "stale": 0,
+    "expired": 2,
+    "ack_lap": 0,
+    "p50_ms": 49.782,
+    "p95_ms": 6264.49,
+    "max_ms": 9013.253,
+    "ver_applied_cuoi": 100,
+    "led_applied_cuoi": 0,
+    "python": "3.12.9"
+  },
+  "led_cuoi": {
+    "esp32_ver": 100,
+    "esp32_led": 0,
+    "lenh_led": 0,
+    "khop": true
+  }
+}

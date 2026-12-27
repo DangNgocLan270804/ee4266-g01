@@ -1,0 +1,3 @@
+{"t_ms":1798103222804.768,"event":"run_start","run":"E3-L10-ACON-r1","dir":"D:\\ee4266\\ee4266-gXX\\server\\logger\\logs\\E3-L10-ACON-r1"}
+{"t_ms":1798103240968.759,"event":"ctl_ack","run":"E3-L10-ACON-r1","action":"start","state":"ready","clock_before":{"ok":true,"rtt_min_ms":0.519,"offset_ms":0.885,"err_bound_ms":1.144,"limit_ms":15.0}}
+{"t_ms":1798103552539.264,"event":"run_stop","run":"E3-L10-ACON-r1"}

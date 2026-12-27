@@ -1,0 +1,18 @@
+{
+  "run_id": "E6-L0-r3_20261226_171715",
+  "ten_luot": "E6-L0-r3",
+  "sent": 100,
+  "acked": 100,
+  "missing": 0,
+  "applied": 100,
+  "duplicate": 0,
+  "stale": 0,
+  "expired": 0,
+  "ack_lap": 0,
+  "p50_ms": 49.37,
+  "p95_ms": 50.096,
+  "max_ms": 70.874,
+  "ver_applied_cuoi": 100,
+  "led_applied_cuoi": 0,
+  "python": "3.12.9"
+}

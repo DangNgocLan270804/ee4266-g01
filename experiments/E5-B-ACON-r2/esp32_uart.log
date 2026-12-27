@@ -1,0 +1,730 @@
+1798108697516	ets Jul 29 2019 12:21:46
+1798108697516	
+1798108697516	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798108697516	configsip: 0, SPIWP:0xee
+1798108697516	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798108697516	mode:DIO, clock div:2
+1798108697516	load:0x3fff0040,len:6272
+1798108697541	load:0x40078000,len:15848
+1798108697541	load:0x40080400,len:3920
+1798108697541	entry 0x4008063c
+1798108697541	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798108697541	I (27) boot: compile time Dec  5 2026 09:55:16
+1798108697541	I (28) boot: Multicore bootloader
+1798108697541	I (29) boot: chip revision: v3.1
+1798108697550	>>> status
+1798108697563	I (31) boot.esp32: SPI Speed      : 40MHz
+1798108697563	I (35) boot.esp32: SPI Mode       : DIO
+1798108697564	I (39) boot.esp32: SPI Flash Size : 4MB
+1798108697564	I (42) boot: Enabling RNG early entropy source...
+1798108697564	I (47) boot: Partition Table:
+1798108697564	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798108697586	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798108697586	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798108697586	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798108697586	I (75) boot: End of partition table
+1798108697786	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798108697786	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798108697786	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798108697942	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798108697942	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798108697976	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798108697976	I (452) boot: Loaded app from partition at offset 0x10000
+1798108697976	I (452) boot: Disabling RNG early entropy source...
+1798108697976	I (463) cpu_start: Multicore app
+1798108697976	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798108697998	I (471) cpu_start: Pro cpu start user code
+1798108697998	I (471) cpu_start: cpu freq: 160000000 Hz
+1798108697998	I (473) app_init: Application information:
+1798108697998	I (477) app_init: Project name:     CoAP-M2
+1798108697998	I (481) app_init: App version:      1
+1798108697998	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798108698020	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798108698020	I (494) app_init: ESP-IDF:          6.0.0
+1798108698020	I (497) efuse_init: Min chip rev:     v0.0
+1798108698020	I (501) efuse_init: Max chip rev:     v3.99 
+1798108698020	I (505) efuse_init: Chip rev:         v3.1
+1798108698043	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798108698043	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798108698043	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798108698043	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798108698065	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798108698065	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798108698065	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798108698158	I (555) spi_flash: detected chip: generic
+1798108698158	I (559) spi_flash: flash io: dio
+1798108698159	I (563) main_task: Started on CPU0
+1798108698159	I (565) main_task: Calling app_main()
+1798108698159	I (639) wifi:wifi driver task: 3ffc8ff4, prio:23, stack:6656, core=0
+1798108698159	I (655) wifi:wifi firmware version: 44738b4
+1798108698181	I (656) wifi:wifi certification version: v7.0
+1798108698181	I (656) wifi:config NVS flash: enabled
+1798108698181	I (656) wifi:config nano formatting: disabled
+1798108698181	I (660) wifi:Init data frame dynamic rx buffer num: 32
+1798108698181	I (665) wifi:Init static rx mgmt buffer num: 5
+1798108698203	I (669) wifi:Init management short buffer num: 32
+1798108698203	I (674) wifi:Init dynamic tx buffer num: 32
+1798108698203	I (678) wifi:Init static rx buffer size: 1600
+1798108698203	I (682) wifi:Init static rx buffer num: 10
+1798108698203	I (685) wifi:Init dynamic rx buffer num: 32
+1798108698203	I (691) wifi_init: rx ba win: 6
+1798108698225	I (692) wifi_init: accept mbox: 6
+1798108698225	I (695) wifi_init: tcpip mbox: 32
+1798108698225	I (698) wifi_init: udp mbox: 6
+1798108698225	I (701) wifi_init: tcp mbox: 6
+1798108698225	I (704) wifi_init: tcp tx win: 5760
+1798108698225	I (707) wifi_init: tcp rx win: 5760
+1798108698225	I (710) wifi_init: tcp mss: 1440
+1798108698225	I (713) wifi_init: WiFi IRAM OP enabled
+1798108698395	I (717) wifi_init: WiFi RX IRAM OP enabled
+1798108698395	I (723) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798108698395	I (810) wifi:mode : sta (00:70:07:83:66:04)
+1798108698395	I (811) wifi:enable tsf
+1798108698395	I (814) wifi:Set ps type: 0, coexist: 0
+1798108698395	
+1798108698516	I (895) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798108698516	I (896) wifi:state: init -> auth (0xb0)
+1798108698516	I (962) wifi:state: auth -> assoc (0x0)
+1798108698516	I (984) wifi:state: assoc -> run (0x10)
+1798108698596	I (1012) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798108698596	I (1013) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -32
+1798108698596	I (1019) wifi:pm start, type: 0
+1798108698596	
+1798108698596	I (1020) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798108698796	I (1096) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798108698796	I (1096) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798108699551	>>> status
+1798108699559	I (2042) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798108699559	node=g01/esp32-1 boot=278 run=run1 state=idle seq=0/0
+1798108699559	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108699582	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108699582	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108699582	node=g01/esp32-1 boot=278 run=run1 state=idle seq=0/0
+1798108699604	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108699604	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108699604	Sẵn sàng, gõ help
+1798108699604	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108699804	I (2092) main_task: Returned from app_main()
+1798108700004	I (2308) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798108700004	I (2313) SNTP: đã đồng bộ, epoch=1798108699
+1798108701554	>>> status
+1798108701579	node=g01/esp32-1 boot=278 run=run1 state=idle seq=0/0
+1798108701579	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108701579	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108701779	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108723131	ets Jul 29 2019 12:21:46
+1798108723131	
+1798108723131	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798108723131	configsip: 0, SPIWP:0xee
+1798108723131	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798108723131	mode:DIO, clock div:2
+1798108723131	load:0x3fff0040,len:6272
+1798108723156	load:0x40078000,len:15848
+1798108723156	load:0x40080400,len:3920
+1798108723156	entry 0x4008063c
+1798108723156	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798108723156	I (27) boot: compile time Dec  5 2026 09:55:16
+1798108723156	I (28) boot: Multicore bootloader
+1798108723156	I (29) boot: chip revision: v3.1
+1798108723178	I (31) boot.esp32: SPI Speed      : 40MHz
+1798108723178	I (35) boot.esp32: SPI Mode       : DIO
+1798108723178	I (39) boot.esp32: SPI Flash Size : 4MB
+1798108723178	I (42) boot: Enabling RNG early entropy source...
+1798108723178	I (47) boot: Partition Table:
+1798108723178	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798108723201	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798108723201	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798108723201	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798108723201	I (75) boot: End of partition table
+1798108723401	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798108723401	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798108723401	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798108723557	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798108723557	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798108723590	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798108723591	I (452) boot: Loaded app from partition at offset 0x10000
+1798108723591	I (452) boot: Disabling RNG early entropy source...
+1798108723591	I (463) cpu_start: Multicore app
+1798108723591	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798108723613	I (471) cpu_start: Pro cpu start user code
+1798108723613	I (471) cpu_start: cpu freq: 160000000 Hz
+1798108723613	I (473) app_init: Application information:
+1798108723613	I (477) app_init: Project name:     CoAP-M2
+1798108723613	I (481) app_init: App version:      1
+1798108723613	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798108723635	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798108723635	I (494) app_init: ESP-IDF:          6.0.0
+1798108723635	I (497) efuse_init: Min chip rev:     v0.0
+1798108723635	I (501) efuse_init: Max chip rev:     v3.99 
+1798108723635	I (505) efuse_init: Chip rev:         v3.1
+1798108723657	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798108723657	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798108723657	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798108723657	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798108723680	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798108723680	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798108723680	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798108723734	I (555) spi_flash: detected chip: generic
+1798108723734	I (559) spi_flash: flash io: dio
+1798108723734	I (563) main_task: Started on CPU0
+1798108723734	I (565) main_task: Calling app_main()
+1798108723734	I (600) wifi:wifi driver task: 3ffc8fe8, prio:23, stack:6656, core=0
+1798108723734	I (616) wifi:wifi firmware version: 44738b4
+1798108723756	I (617) wifi:wifi certification version: v7.0
+1798108723757	I (617) wifi:config NVS flash: enabled
+1798108723757	I (617) wifi:config nano formatting: disabled
+1798108723757	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798108723757	I (626) wifi:Init static rx mgmt buffer num: 5
+1798108723779	I (630) wifi:Init management short buffer num: 32
+1798108723779	I (635) wifi:Init dynamic tx buffer num: 32
+1798108723779	I (639) wifi:Init static rx buffer size: 1600
+1798108723779	I (643) wifi:Init static rx buffer num: 10
+1798108723779	I (646) wifi:Init dynamic rx buffer num: 32
+1798108723779	I (652) wifi_init: rx ba win: 6
+1798108723801	I (653) wifi_init: accept mbox: 6
+1798108723801	I (656) wifi_init: tcpip mbox: 32
+1798108723801	I (659) wifi_init: udp mbox: 6
+1798108723801	I (662) wifi_init: tcp mbox: 6
+1798108723801	I (665) wifi_init: tcp tx win: 5760
+1798108723801	I (668) wifi_init: tcp rx win: 5760
+1798108723801	I (671) wifi_init: tcp mss: 1440
+1798108723801	I (674) wifi_init: WiFi IRAM OP enabled
+1798108723996	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798108723996	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798108723996	I (772) wifi:mode : sta (00:70:07:83:66:04)
+1798108723996	I (773) wifi:enable tsf
+1798108723996	I (776) wifi:Set ps type: 0, coexist: 0
+1798108723996	
+1798108724104	I (881) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798108724104	I (882) wifi:state: init -> auth (0xb0)
+1798108724104	I (947) wifi:state: auth -> assoc (0x0)
+1798108724104	I (958) wifi:state: assoc -> run (0x10)
+1798108724199	I (986) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798108724199	I (986) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -42
+1798108724199	I (992) wifi:pm start, type: 0
+1798108724199	
+1798108724200	I (993) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798108724400	I (1081) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798108724400	I (1082) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798108725202	I (2018) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798108725203	Sẵn sàng, gõ help
+1798108725203	I (2026) main_task: Returned from app_main()
+1798108725403	I (2109) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798108725403	I (2113) SNTP: đã đồng bộ, epoch=1798108725
+1798108728111	>>> status
+1798108728411	ets Jul 29 2019 12:21:46
+1798108728411	
+1798108728411	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798108728411	configsip: 0, SPIWP:0xee
+1798108728435	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798108728436	mode:DIO, clock div:2
+1798108728436	load:0x3fff0040,len:6272
+1798108728436	load:0x40078000,len:15848
+1798108728436	load:0x40080400,len:3920
+1798108728436	entry 0x4008063c
+1798108728436	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798108728458	I (27) boot: compile time Dec  5 2026 09:55:16
+1798108728458	I (28) boot: Multicore bootloader
+1798108728458	I (29) boot: chip revision: v3.1
+1798108728458	I (31) boot.esp32: SPI Speed      : 40MHz
+1798108728458	I (35) boot.esp32: SPI Mode       : DIO
+1798108728458	I (39) boot.esp32: SPI Flash Size : 4MB
+1798108728480	I (42) boot: Enabling RNG early entropy source...
+1798108728480	I (47) boot: Partition Table:
+1798108728480	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798108728480	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798108728537	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798108728537	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798108728537	I (75) boot: End of partition table
+1798108728537	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798108728737	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798108728737	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798108728847	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798108728847	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798108728881	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798108728881	I (452) boot: Loaded app from partition at offset 0x10000
+1798108728881	I (452) boot: Disabling RNG early entropy source...
+1798108728881	I (463) cpu_start: Multicore app
+1798108728881	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798108728903	I (471) cpu_start: Pro cpu start user code
+1798108728903	I (471) cpu_start: cpu freq: 160000000 Hz
+1798108728903	I (473) app_init: Application information:
+1798108728903	I (477) app_init: Project name:     CoAP-M2
+1798108728903	I (481) app_init: App version:      1
+1798108728903	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798108728925	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798108728925	I (494) app_init: ESP-IDF:          6.0.0
+1798108728925	I (497) efuse_init: Min chip rev:     v0.0
+1798108728925	I (501) efuse_init: Max chip rev:     v3.99 
+1798108728925	I (505) efuse_init: Chip rev:         v3.1
+1798108728947	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798108728947	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798108728947	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798108728947	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798108728970	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798108728970	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798108728970	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798108729024	I (555) spi_flash: detected chip: generic
+1798108729024	I (559) spi_flash: flash io: dio
+1798108729024	I (563) main_task: Started on CPU0
+1798108729024	I (565) main_task: Calling app_main()
+1798108729024	I (600) wifi:wifi driver task: 3ffc8fe8, prio:23, stack:6656, core=0
+1798108729024	I (616) wifi:wifi firmware version: 44738b4
+1798108729046	I (617) wifi:wifi certification version: v7.0
+1798108729047	I (617) wifi:config NVS flash: enabled
+1798108729047	I (617) wifi:config nano formatting: disabled
+1798108729047	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798108729047	I (626) wifi:Init static rx mgmt buffer num: 5
+1798108729069	I (630) wifi:Init management short buffer num: 32
+1798108729069	I (635) wifi:Init dynamic tx buffer num: 32
+1798108729069	I (639) wifi:Init static rx buffer size: 1600
+1798108729069	I (643) wifi:Init static rx buffer num: 10
+1798108729069	I (646) wifi:Init dynamic rx buffer num: 32
+1798108729069	I (652) wifi_init: rx ba win: 6
+1798108729091	I (653) wifi_init: accept mbox: 6
+1798108729091	I (656) wifi_init: tcpip mbox: 32
+1798108729091	I (659) wifi_init: udp mbox: 6
+1798108729091	I (662) wifi_init: tcp mbox: 6
+1798108729091	I (665) wifi_init: tcp tx win: 5760
+1798108729091	I (668) wifi_init: tcp rx win: 5760
+1798108729091	I (671) wifi_init: tcp mss: 1440
+1798108729091	I (674) wifi_init: WiFi IRAM OP enabled
+1798108729218	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798108729218	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798108729218	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798108729218	I (771) wifi:enable tsf
+1798108729218	I (774) wifi:Set ps type: 0, coexist: 0
+1798108729218	
+1798108729333	I (813) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798108729333	I (814) wifi:state: init -> auth (0xb0)
+1798108729333	I (887) wifi:state: auth -> assoc (0x0)
+1798108729333	I (897) wifi:state: assoc -> run (0x10)
+1798108729421	I (924) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798108729421	I (925) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -44
+1798108729421	I (931) wifi:pm start, type: 0
+1798108729421	
+1798108729421	I (931) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798108729622	I (1013) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798108729622	I (1014) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798108730114	>>> status
+1798108730378	I (1956) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798108730378	node=g01/esp32-1 boot=280 run=run1 state=idle seq=0/0
+1798108730378	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108730578	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108730579	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108730579	Sẵn sàng, gõ help
+1798108730579	I (1983) main_task: Returned from app_main()
+1798108732116	>>> status
+1798108732141	node=g01/esp32-1 boot=280 run=run1 state=idle seq=0/0
+1798108732141	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108732141	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108732341	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108733343	I (4906) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798108733343	I (4911) SNTP: đã đồng bộ, epoch=1798108733
+1798108734118	>>> status
+1798108734142	node=g01/esp32-1 boot=280 run=run1 state=idle seq=0/0
+1798108734143	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108734143	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108734343	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108737551	ets Jul 29 2019 12:21:46
+1798108737552	
+1798108737574	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798108737574	configsip: 0, SPIWP:0xee
+1798108737574	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798108737574	mode:DIO, clock div:2
+1798108737574	load:0x3fff0040,len:6272
+1798108737574	load:0x40078000,len:15848
+1798108737574	load:0x40080400,len:3920
+1798108737599	entry 0x4008063c
+1798108737599	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798108737599	I (27) boot: compile time Dec  5 2026 09:55:16
+1798108737599	I (28) boot: Multicore bootloader
+1798108737599	I (29) boot: chip revision: v3.1
+1798108737599	I (31) boot.esp32: SPI Speed      : 40MHz
+1798108737621	I (35) boot.esp32: SPI Mode       : DIO
+1798108737621	I (39) boot.esp32: SPI Flash Size : 4MB
+1798108737621	I (42) boot: Enabling RNG early entropy source...
+1798108737622	I (47) boot: Partition Table:
+1798108737622	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798108737644	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798108737644	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798108737644	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798108737644	I (75) boot: End of partition table
+1798108737844	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798108737845	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798108737845	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798108737997	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798108737997	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798108738031	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798108738031	I (452) boot: Loaded app from partition at offset 0x10000
+1798108738031	I (452) boot: Disabling RNG early entropy source...
+1798108738031	I (463) cpu_start: Multicore app
+1798108738031	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798108738053	I (471) cpu_start: Pro cpu start user code
+1798108738053	I (471) cpu_start: cpu freq: 160000000 Hz
+1798108738053	I (473) app_init: Application information:
+1798108738053	I (477) app_init: Project name:     CoAP-M2
+1798108738053	I (481) app_init: App version:      1
+1798108738053	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798108738075	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798108738075	I (494) app_init: ESP-IDF:          6.0.0
+1798108738075	I (497) efuse_init: Min chip rev:     v0.0
+1798108738075	I (501) efuse_init: Max chip rev:     v3.99 
+1798108738075	I (505) efuse_init: Chip rev:         v3.1
+1798108738097	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798108738097	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798108738097	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798108738097	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798108738119	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798108738119	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798108738119	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798108738320	I (555) spi_flash: detected chip: generic
+1798108738921	I (559) spi_flas�ets Jul 29 2019 12:21:46
+1798108738921	
+1798108738941	rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+1798108738941	configsip: 0, SPIWP:0xee
+1798108738941	clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+1798108738941	mode:DIO, clock div:2
+1798108738941	load:0x3fff0040,len:6272
+1798108738941	load:0x40078000,len:15848
+1798108738941	load:0x40080400,len:3920
+1798108738966	entry 0x4008063c
+1798108738966	I (27) boot: ESP-IDF 6.0.0 2nd stage bootloader
+1798108738966	I (27) boot: compile time Dec  5 2026 09:55:16
+1798108738966	I (28) boot: Multicore bootloader
+1798108738966	I (29) boot: chip revision: v3.1
+1798108738966	I (31) boot.esp32: SPI Speed      : 40MHz
+1798108738988	I (35) boot.esp32: SPI Mode       : DIO
+1798108738989	I (39) boot.esp32: SPI Flash Size : 4MB
+1798108738989	I (42) boot: Enabling RNG early entropy source...
+1798108738989	I (47) boot: Partition Table:
+1798108738989	I (49) boot: ## Label            Usage          Type ST Offset   Length
+1798108739011	I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+1798108739011	I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+1798108739011	I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+1798108739011	I (75) boot: End of partition table
+1798108739211	I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1fe88h (130696) map
+1798108739211	I (133) esp_image: segment 1: paddr=0002feb0 vaddr=3ffb0000 size=00168h (   360) load
+1798108739211	I (133) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=b2068h (729192) map
+1798108739364	I (396) esp_image: segment 3: paddr=000e2090 vaddr=3ffb0168 size=04754h ( 18260) load
+1798108739364	I (404) esp_image: segment 4: paddr=000e67ec vaddr=40080000 size=1623ch ( 90684) load
+1798108739398	I (441) esp_image: segment 5: paddr=000fca30 vaddr=50000000 size=00028h (    40) load
+1798108739398	I (452) boot: Loaded app from partition at offset 0x10000
+1798108739398	I (452) boot: Disabling RNG early entropy source...
+1798108739398	I (463) cpu_start: Multicore app
+1798108739398	I (471) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+1798108739420	I (471) cpu_start: Pro cpu start user code
+1798108739420	I (471) cpu_start: cpu freq: 160000000 Hz
+1798108739420	I (473) app_init: Application information:
+1798108739420	I (477) app_init: Project name:     CoAP-M2
+1798108739421	I (481) app_init: App version:      1
+1798108739421	I (484) app_init: Compile time:     Dec  5 2026 09:54:09
+1798108739442	I (489) app_init: ELF file SHA256:  92aa2b6ee...
+1798108739442	I (494) app_init: ESP-IDF:          6.0.0
+1798108739442	I (497) efuse_init: Min chip rev:     v0.0
+1798108739443	I (501) efuse_init: Max chip rev:     v3.99 
+1798108739443	I (505) efuse_init: Chip rev:         v3.1
+1798108739465	I (509) heap_init: Initializing. RAM available for dynamic allocation:
+1798108739465	I (516) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM
+1798108739465	I (521) heap_init: At 3FFBE9E8 len 00021618 (133 KiB): DRAM
+1798108739465	I (526) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+1798108739487	I (531) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+1798108739487	I (537) heap_init: At 4009623C len 00009DC4 (39 KiB): IRAM
+1798108739487	W (543) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+1798108739542	I (555) spi_flash: detected chip: generic
+1798108739542	I (559) spi_flash: flash io: dio
+1798108739542	I (563) main_task: Started on CPU0
+1798108739542	I (565) main_task: Calling app_main()
+1798108739542	I (600) wifi:wifi driver task: 3ffc8fe8, prio:23, stack:6656, core=0
+1798108739542	I (616) wifi:wifi firmware version: 44738b4
+1798108739564	I (617) wifi:wifi certification version: v7.0
+1798108739564	I (617) wifi:config NVS flash: enabled
+1798108739564	I (617) wifi:config nano formatting: disabled
+1798108739564	I (621) wifi:Init data frame dynamic rx buffer num: 32
+1798108739564	I (626) wifi:Init static rx mgmt buffer num: 5
+1798108739586	I (630) wifi:Init management short buffer num: 32
+1798108739586	I (635) wifi:Init dynamic tx buffer num: 32
+1798108739586	I (639) wifi:Init static rx buffer size: 1600
+1798108739586	I (643) wifi:Init static rx buffer num: 10
+1798108739586	I (646) wifi:Init dynamic rx buffer num: 32
+1798108739586	I (652) wifi_init: rx ba win: 6
+1798108739609	I (653) wifi_init: accept mbox: 6
+1798108739609	I (656) wifi_init: tcpip mbox: 32
+1798108739609	I (659) wifi_init: udp mbox: 6
+1798108739609	I (662) wifi_init: tcp mbox: 6
+1798108739609	I (665) wifi_init: tcp tx win: 5760
+1798108739609	I (668) wifi_init: tcp rx win: 5760
+1798108739609	I (671) wifi_init: tcp mss: 1440
+1798108739609	I (674) wifi_init: WiFi IRAM OP enabled
+1798108739766	I (678) wifi_init: WiFi RX IRAM OP enabled
+1798108739766	I (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+1798108739766	I (770) wifi:mode : sta (00:70:07:83:66:04)
+1798108739766	I (771) wifi:enable tsf
+1798108739766	I (774) wifi:Set ps type: 0, coexist: 0
+1798108739766	
+1798108739864	I (843) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0
+1798108739864	I (844) wifi:state: init -> auth (0xb0)
+1798108739864	I (901) wifi:state: auth -> assoc (0x0)
+1798108739864	I (913) wifi:state: assoc -> run (0x10)
+1798108739887	I (939) wifi:connected with Clawnicals, aid = 1, channel 1, BW20, bssid = d8:80:83:ca:59:c9
+1798108739887	I (940) wifi:security: WPA2-PSK-SHA256, phy: bgn, rssi: -47
+1798108739887	I (946) wifi:pm start, type: 0
+1798108739887	
+1798108739887	I (946) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+1798108740088	I (954) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+1798108740088	I (961) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+1798108741090	I (1985) esp_netif_handlers: sta ip: 10.42.0.157, mask: 255.255.255.0, gw: 10.42.0.1
+1798108741090	Sẵn sàng, gõ help
+1798108741090	I (1993) main_task: Returned from app_main()
+1798108742552	>>> status
+1798108742577	node=g01/esp32-1 boot=281 run=run1 state=idle seq=0/0
+1798108742577	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108742577	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108742778	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108744555	>>> status
+1798108744580	node=g01/esp32-1 boot=281 run=run1 state=idle seq=0/0
+1798108744580	wifi=1 sntp=0 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108744580	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108744781	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108744981	I (6032) wifi:<ba-add>idx:0 (ifx:0, d8:80:83:ca:59:c9), tid:0, ssn:1, winSize:64
+1798108745984	I (6892) SNTP: đã đồng bộ, epoch=1798108745
+1798108746557	>>> status
+1798108746583	node=g01/esp32-1 boot=281 run=run1 state=idle seq=0/0
+1798108746583	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108746583	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108746783	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108749688	>>> mode con
+1798108749791	OK: mode=CON
+1798108749791	>>> status
+1798108749816	node=g01/esp32-1 boot=281 run=run1 state=idle seq=0/0
+1798108749816	wifi=1 sntp=1 net=1 | mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108749816	generated=0 enqueued=0 dropped_src=0 send_ok=0 send_fail=0 queue_max=0 queue=0
+1798108750016	led=0 last_ver=-1 | lệnh: applied=0 duplicate=0 stale=0 expired=0 malformed=0
+1798108752799	>>> run E5-B-ACON-r2-warmup
+1798108752820	OK: run=E5-B-ACON-r2-warmup
+1798108752820	>>> start 10
+1798108753020	OK: bắt đầu 'E5-B-ACON-r2-warmup', 10 mẫu, mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108762864	
+1798108762864	===RUN_BEGIN run=E5-B-ACON-r2-warmup dev=esp32-1 boot=281 mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1 queue_len=100 drain_ms=180000 period_us=1000000
+1798108762886	COUNTERS generated=10 enqueued=10 dropped_src=0 send_ok=10 send_fail=0 queue_max=1
+1798108762886	seq,t_gen,t_send_start,t_done
+1798108762886	1,1798108753822,1798108753829,1798108753837
+1798108762887	2,1798108754822,1798108754827,1798108754836
+1798108762887	3,1798108755822,1798108755825,1798108755836
+1798108762887	4,1798108756822,1798108756826,1798108756839
+1798108763087	5,1798108757822,1798108757829,1798108757837
+1798108763088	6,1798108758822,1798108758827,1798108758838
+1798108763088	7,1798108759822,1798108759830,1798108759840
+1798108763088	8,1798108760822,1798108760824,1798108760835
+1798108763088	9,1798108761822,1798108761824,1798108761836
+1798108763088	10,1798108762822,1798108762825,1798108762840
+1798108763088	===RUN_END
+1798108765095	>>> run E5-B-ACON-r2
+1798108765294	OK: run=E5-B-ACON-r2
+1798108765294	>>> start 200
+1798108765495	OK: bắt đầu 'E5-B-ACON-r2', 200 mẫu, mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1
+1798108965332	
+1798108965332	===RUN_BEGIN run=E5-B-ACON-r2 dev=esp32-1 boot=281 mode=CON ack_timeout_ms=2000 random_factor_x1000=1500 max_retransmit=4 nstart=1 queue_len=100 drain_ms=180000 period_us=1000000
+1798108965354	COUNTERS generated=200 enqueued=200 dropped_src=0 send_ok=200 send_fail=0 queue_max=1
+1798108965354	seq,t_gen,t_send_start,t_done
+1798108965354	1,1798108766296,1798108766299,1798108766309
+1798108965354	2,1798108767296,1798108767299,1798108767310
+1798108965354	3,1798108768296,1798108768299,1798108768308
+1798108965354	4,1798108769296,1798108769297,1798108769305
+1798108965376	5,1798108770296,1798108770302,1798108770316
+1798108965376	6,1798108771296,1798108771298,1798108771306
+1798108965376	7,1798108772296,1798108772297,1798108772309
+1798108965376	8,1798108773296,1798108773299,1798108773310
+1798108965376	9,1798108774296,1798108774302,1798108774314
+1798108965376	10,1798108775296,1798108775298,1798108775310
+1798108965399	11,1798108776296,1798108776299,1798108776310
+1798108965399	12,1798108777296,1798108777299,1798108777312
+1798108965399	13,1798108778296,1798108778302,1798108778313
+1798108965399	14,1798108779296,1798108779303,1798108779314
+1798108965399	15,1798108780296,1798108780303,1798108780317
+1798108965421	16,1798108781296,1798108781299,1798108781310
+1798108965421	17,1798108782296,1798108782300,1798108782311
+1798108965421	18,1798108783296,1798108783300,1798108783308
+1798108965421	19,1798108784296,1798108784300,1798108784314
+1798108965421	20,1798108785296,1798108785303,1798108785314
+1798108965421	21,1798108786296,1798108786297,1798108786309
+1798108965443	22,1798108787296,1798108787301,1798108787314
+1798108965443	23,1798108788296,1798108788298,1798108788310
+1798108965443	24,1798108789296,1798108789298,1798108789312
+1798108965443	25,1798108790296,1798108790300,1798108790312
+1798108965443	26,1798108791296,1798108791302,1798108791314
+1798108965443	27,1798108792296,1798108792302,1798108792312
+1798108965465	28,1798108793296,1798108793302,1798108793318
+1798108965465	29,1798108794296,1798108794303,1798108794313
+1798108965465	30,1798108795296,1798108795303,1798108795313
+1798108965465	31,1798108796296,1798108796303,1798108796314
+1798108965465	32,1798108797296,1798108797297,1798108797308
+1798108965487	33,1798108798296,1798108798298,1798108798309
+1798108965487	34,1798108799296,1798108799299,1798108799310
+1798108965487	35,1798108800296,1798108800302,1798108800313
+1798108965487	36,1798108801296,1798108801297,1798108801312
+1798108965487	37,1798108802296,1798108802301,1798108802313
+1798108965487	38,1798108803296,1798108803303,1798108803318
+1798108965509	39,1798108804296,1798108804301,1798108804313
+1798108965509	40,1798108805296,1798108805303,1798108805315
+1798108965509	41,1798108806296,1798108806299,1798108806311
+1798108965509	42,1798108807296,1798108807302,1798108807312
+1798108965509	43,1798108808296,1798108808302,1798108808313
+1798108965532	44,1798108809296,1798108809302,1798108809312
+1798108965532	45,1798108810296,1798108810301,1798108810314
+1798108965532	46,1798108811296,1798108811303,1798108811314
+1798108965532	47,1798108812296,1798108812298,1798108812308
+1798108965532	48,1798108813296,1798108813299,1798108813307
+1798108965532	49,1798108814296,1798108814304,1798108814314
+1798108965554	50,1798108815296,1798108815297,1798108815307
+1798108965554	51,1798108816296,1798108816297,1798108816310
+1798108965554	52,1798108817296,1798108817301,1798108817314
+1798108965554	53,1798108818296,1798108818298,1798108818308
+1798108965554	54,1798108819296,1798108819298,1798108819312
+1798108965576	55,1798108820296,1798108820302,1798108820314
+1798108965576	56,1798108821296,1798108821298,1798108821308
+1798108965576	57,1798108822296,1798108822299,1798108822311
+1798108965576	58,1798108823296,1798108823301,1798108823313
+1798108965576	59,1798108824296,1798108824302,1798108824317
+1798108965576	60,1798108825296,1798108825300,1798108825309
+1798108965598	61,1798108826296,1798108826299,1798108826311
+1798108965598	62,1798108827296,1798108827300,1798108827310
+1798108965598	63,1798108828296,1798108828300,1798108828310
+1798108965598	64,1798108829296,1798108829302,1798108829317
+1798108965598	65,1798108830296,1798108830300,1798108830311
+1798108965598	66,1798108831296,1798108831303,1798108831311
+1798108965620	67,1798108832296,1798108832299,1798108832310
+1798108965620	68,1798108833296,1798108833300,1798108833316
+1798108965620	69,1798108834296,1798108834298,1798108834310
+1798108965620	70,1798108835297,1798108835300,1798108835312
+1798108965620	71,1798108836296,1798108836303,1798108836314
+1798108965642	72,1798108837296,1798108837299,1798108837312
+1798108965642	73,1798108838296,1798108838302,1798108838315
+1798108965642	74,1798108839296,1798108839298,1798108839310
+1798108965642	75,1798108840296,1798108840301,1798108840318
+1798108965642	76,1798108841296,1798108841301,1798108841316
+1798108965642	77,1798108842296,1798108842297,1798108842309
+1798108965665	78,1798108843296,1798108843299,1798108843311
+1798108965665	79,1798108844296,1798108844301,1798108844315
+1798108965665	80,1798108845296,1798108845298,1798108845309
+1798108965665	81,1798108846296,1798108846299,1798108846310
+1798108965665	82,1798108847296,1798108847298,1798108847309
+1798108965687	83,1798108848296,1798108848300,1798108848317
+1798108965687	84,1798108849296,1798108849298,1798108849310
+1798108965687	85,1798108850296,1798108850299,1798108850310
+1798108965687	86,1798108851296,1798108851299,1798108851310
+1798108965687	87,1798108852296,1798108852299,1798108852310
+1798108965687	88,1798108853296,1798108853299,1798108853317
+1798108965709	89,1798108854296,1798108854300,1798108854313
+1798108965709	90,1798108855296,1798108855303,1798108855319
+1798108965709	91,1798108856296,1798108856301,1798108856313
+1798108965709	92,1798108857296,1798108857303,1798108857318
+1798108965709	93,1798108858296,1798108858300,1798108858310
+1798108965731	94,1798108859296,1798108859301,1798108859315
+1798108965731	95,1798108860296,1798108860298,1798108860312
+1798108965731	96,1798108861296,1798108861301,1798108861314
+1798108965731	97,1798108862296,1798108862297,1798108862308
+1798108965731	98,1798108863296,1798108863303,1798108863316
+1798108965731	99,1798108864296,1798108864299,1798108864309
+1798108965754	100,1798108865296,1798108865301,1798108865311
+1798108965754	101,1798108866296,1798108866302,1798108866315
+1798108965754	102,1798108867296,1798108867298,1798108867309
+1798108965754	103,1798108868296,1798108868298,1798108868316
+1798108965754	104,1798108869296,1798108869298,1798108869308
+1798108965776	105,1798108870296,1798108870297,1798108870310
+1798108965776	106,1798108871296,1798108871298,1798108871309
+1798108965776	107,1798108872296,1798108872299,1798108872312
+1798108965776	108,1798108873296,1798108873301,1798108873312
+1798108965776	109,1798108874296,1798108874302,1798108874314
+1798108965776	110,1798108875296,1798108875297,1798108875307
+1798108965798	111,1798108876296,1798108876298,1798108876311
+1798108965799	112,1798108877296,1798108877303,1798108877314
+1798108965799	113,1798108878296,1798108878298,1798108878312
+1798108965799	114,1798108879296,1798108879301,1798108879311
+1798108965799	115,1798108880296,1798108880300,1798108880310
+1798108965821	116,1798108881296,1798108881300,1798108881313
+1798108965821	117,1798108882296,1798108882301,1798108882312
+1798108965821	118,1798108883296,1798108883302,1798108883316
+1798108965821	119,1798108884296,1798108884298,1798108884309
+1798108965821	120,1798108885296,1798108885301,1798108885314
+1798108965821	121,1798108886296,1798108886297,1798108886309
+1798108965843	122,1798108887296,1798108887299,1798108887311
+1798108965843	123,1798108888296,1798108888302,1798108888315
+1798108965843	124,1798108889296,1798108889303,1798108889315
+1798108965843	125,1798108890296,1798108890298,1798108890312
+1798108965843	126,1798108891296,1798108891301,1798108891312
+1798108965865	127,1798108892296,1798108892302,1798108892313
+1798108965865	128,1798108893296,1798108893297,1798108893308
+1798108965865	129,1798108894296,1798108894297,1798108894308
+1798108965865	130,1798108895296,1798108895297,1798108895312
+1798108965865	131,1798108896296,1798108896301,1798108896313
+1798108965865	132,1798108897296,1798108897302,1798108897315
+1798108965887	133,1798108898296,1798108898297,1798108898308
+1798108965887	134,1798108899296,1798108899297,1798108899310
+1798108965887	135,1798108900296,1798108900300,1798108900317
+1798108965887	136,1798108901296,1798108901298,1798108901309
+1798108965887	137,1798108902296,1798108902299,1798108902310
+1798108965909	138,1798108903296,1798108903302,1798108903315
+1798108965909	139,1798108904296,1798108904298,1798108904317
+1798108965909	140,1798108905296,1798108905301,1798108905311
+1798108965909	141,1798108906296,1798108906301,1798108906310
+1798108965909	142,1798108907296,1798108907300,1798108907309
+1798108965931	143,1798108908296,1798108908298,1798108908310
+1798108965931	144,1798108909296,1798108909300,1798108909314
+1798108965931	145,1798108910296,1798108910297,1798108910309
+1798108965931	146,1798108911296,1798108911299,1798108911309
+1798108965931	147,1798108912296,1798108912299,1798108912309
+1798108965931	148,1798108913296,1798108913299,1798108913311
+1798108965954	149,1798108914296,1798108914302,1798108914313
+1798108965954	150,1798108915296,1798108915297,1798108915308
+1798108965954	151,1798108916296,1798108916298,1798108916311
+1798108965954	152,1798108917296,1798108917300,1798108917312
+1798108965954	153,1798108918296,1798108918301,1798108918312
+1798108965976	154,1798108919296,1798108919301,1798108919316
+1798108965976	155,1798108920296,1798108920299,1798108920314
+1798108965976	156,1798108921296,1798108921297,1798108921310
+1798108965976	157,1798108922296,1798108922300,1798108922311
+1798108965976	158,1798108923296,1798108923303,1798108923314
+1798108965976	159,1798108924296,1798108924299,1798108924310
+1798108965998	160,1798108925296,1798108925299,1798108925313
+1798108965998	161,1798108926296,1798108926297,1798108926308
+1798108965998	162,1798108927296,1798108927303,1798108927316
+1798108965998	163,1798108928296,1798108928299,1798108928313
+1798108965998	164,1798108929296,1798108929303,1798108929312
+1798108966021	165,1798108930296,1798108930297,1798108930307
+1798108966021	166,1798108931296,1798108931297,1798108931307
+1798108966021	167,1798108932296,1798108932297,1798108932307
+1798108966021	168,1798108933297,1798108933303,1798108933316
+1798108966021	169,1798108934296,1798108934299,1798108934310
+1798108966021	170,1798108935296,1798108935300,1798108935311
+1798108966043	171,1798108936296,1798108936300,1798108936314
+1798108966043	172,1798108937296,1798108937303,1798108937314
+1798108966043	173,1798108938296,1798108938303,1798108938320
+1798108966043	174,1798108939296,1798108939301,1798108939312
+1798108966043	175,1798108940296,1798108940300,1798108940309
+1798108966065	176,1798108941296,1798108941298,1798108941311
+1798108966065	177,1798108942296,1798108942300,1798108942311
+1798108966065	178,1798108943296,1798108943301,1798108943311
+1798108966065	179,1798108944296,1798108944302,1798108944313
+1798108966065	180,1798108945296,1798108945297,1798108945310
+1798108966065	181,1798108946296,1798108946302,1798108946315
+1798108966087	182,1798108947296,1798108947298,1798108947310
+1798108966087	183,1798108948296,1798108948300,1798108948318
+1798108966087	184,1798108949296,1798108949302,1798108949320
+1798108966087	185,1798108950296,1798108950298,1798108950310
+1798108966087	186,1798108951296,1798108951301,1798108951314
+1798108966109	187,1798108952296,1798108952297,1798108952309
+1798108966109	188,1798108953296,1798108953300,1798108953312
+1798108966109	189,1798108954296,1798108954303,1798108954314
+1798108966109	190,1798108955296,1798108955303,1798108955314
+1798108966109	191,1798108956296,1798108956297,1798108956310
+1798108966109	192,1798108957296,1798108957301,1798108957312
+1798108966131	193,1798108958296,1798108958297,1798108958307
+1798108966131	194,1798108959296,1798108959300,1798108959311
+1798108966131	195,1798108960296,1798108960302,1798108960312
+1798108966131	196,1798108961296,1798108961301,1798108961311
+1798108966131	197,1798108962296,1798108962301,1798108962313
+1798108966332	198,1798108963296,1798108963302,1798108963311
+1798108966332	199,1798108964296,1798108964302,1798108964315
+1798108966332	200,1798108965296,1798108965298,1798108965312
+1798108966332	===RUN_END
