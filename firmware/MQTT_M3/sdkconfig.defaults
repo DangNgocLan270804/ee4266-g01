@@ -1,0 +1,7 @@
+# Giữ bản tin trong outbox >= 300 s (E5 mất uplink 60 s); mặc định của esp-mqtt chỉ 30 s
+CONFIG_MQTT_USE_CUSTOM_CONFIG=y
+CONFIG_MQTT_OUTBOX_EXPIRED_TIMEOUT_MS=300000
+
+# Giao tiếp UART0 console 115200 bps
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
